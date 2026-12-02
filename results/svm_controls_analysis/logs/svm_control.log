@@ -1,0 +1,38 @@
+Python 3.12.14 | pandas 2.2.3 | numpy 2.3.5 | sklearn 1.7.2
+                train  validation   test
+attack_cat                              
+Normal          43520       10741  37000
+Generic         28550        7676  18871
+Exploits        25953        6664  11132
+Fuzzers         14069        3424   6062
+DoS              9482        2378   4089
+Reconnaissance   6458        1622   3496
+Analysis         1453         369    677
+Backdoor         1168         293    583
+Shellcode         897         213    378
+Worms             101          28     44
+Excluded attack families: ['NONE']
+Planned fits including selection: 4
+Evaluation mode: full test
+Shared full test rows: 82332
+[1/1] Exclude NONE: train=131,651, validation=33,408
+  Select candidate 1: {'C': 1.0, 'gamma': 'scale'}
+  Select candidate 2: {'C': 10.0, 'gamma': 'scale'}
+  Selected: {'C': 1.0, 'gamma': 'scale'}
+  Start fit: NONE, Q1, seed=42
+  Fit complete: 267.0s. Validation scoring...
+  Test scoring...
+  NONE Q1: unseen=N/A, seen=78.42%, FPR=3.71%
+  Start fit: NONE, Q2, seed=42
+  Fit complete: 277.9s. Validation scoring...
+  Test scoring...
+  NONE Q2: unseen=N/A, seen=66.34%, FPR=4.15%
+  family question  seed       split  threshold   rows  normal_rows  unseen_rows  seen_attack_rows unseen_recall  seen_recall       fpr  accuracy  binary_f1  average_precision     tn    fp     fn     tp
+0   NONE       Q1    42  validation   1.114207  33408        10741            0             22667          None     0.801032  0.009869  0.861830   0.887222           0.992477  10635   106   4510  18157
+1   NONE       Q1    42        test   1.114207  82332        37000            0             45332          None     0.784170  0.037135  0.864476   0.864347           0.967691  35626  1374   9784  35548
+2   NONE       Q2    42  validation   1.126708  33408        10741            0             22667          None     0.783386  0.009962  0.849826   0.876218           0.991727  10634   107   4910  17757
+3   NONE       Q2    42        test   1.126708  82332        37000            0             45332          None     0.663439  0.041459  0.796057   0.781768           0.948477  35466  1534  15257  30075
+All requested experiments completed
+Validation only: excluded-family recall is intentionally unavailable.
+Results: strengthen_20261120/svm_control
+ZIP: strengthen_20261120/svm_control_bundle.zip

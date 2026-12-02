@@ -1,0 +1,33 @@
+{
+  "key": [
+    "Backdoor",
+    1,
+    42,
+    {
+      "C": 1.0,
+      "gamma": "scale"
+    }
+  ],
+  "parameters": {
+    "C": 1.0,
+    "gamma": "scale"
+  },
+  "seen_recall": 0.8003486189326897,
+  "threshold": 1.112721367792273,
+  "timing": {
+    "phase": "selection",
+    "family": "Backdoor",
+    "question": "Q1",
+    "seed": 42,
+    "candidate": 1,
+    "C": 1.0,
+    "gamma": "scale",
+    "train_rows": 130483,
+    "validation_rows": 33115,
+    "test_rows": 0,
+    "fit_seconds": 1119.7947243750095,
+    "validation_predict_seconds": 107.10343575000297,
+    "test_predict_seconds": null,
+    "run_seconds": 1226.9442744170083
+  }
+}

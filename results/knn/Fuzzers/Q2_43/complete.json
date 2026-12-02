@@ -1,0 +1,57 @@
+{
+  "metrics": [
+    {
+      "family": "Fuzzers",
+      "question": "Q2",
+      "seed": 43,
+      "split": "validation",
+      "threshold": 0.8679038939967513,
+      "rows": 29984,
+      "normal_rows": 10741,
+      "unseen_rows": 0,
+      "seen_attack_rows": 19243,
+      "unseen_recall": null,
+      "seen_recall": 0.9146702697084654,
+      "fpr": 0.009868727306582255,
+      "accuracy": 0.9417022411953042,
+      "binary_f1": 0.9526928281461434,
+      "average_precision": 0.995479650534912,
+      "tn": 10635,
+      "fp": 106,
+      "fn": 1642,
+      "tp": 17601
+    },
+    {
+      "family": "Fuzzers",
+      "question": "Q2",
+      "seed": 43,
+      "split": "test",
+      "threshold": 0.8679038939967513,
+      "rows": 82332,
+      "normal_rows": 37000,
+      "unseen_rows": 6062,
+      "seen_attack_rows": 39270,
+      "unseen_recall": 0.23820521280105575,
+      "seen_recall": 0.9117901706137,
+      "fpr": 0.03718918918918919,
+      "accuracy": 0.8851236457270563,
+      "binary_f1": 0.8873484361228233,
+      "average_precision": 0.9550660411986822,
+      "tn": 35624,
+      "fp": 1376,
+      "fn": 8082,
+      "tp": 37250
+    }
+  ],
+  "timing": {
+    "family": "Fuzzers",
+    "question": "Q2",
+    "seed": 43,
+    "weights": "distance",
+    "n_neighbors": 11,
+    "fit_seconds": 0.1077671250095591,
+    "validation_predict_seconds": 5.320952249981929,
+    "test_predict_seconds": 15.71133474999806,
+    "total_seconds": 21.2516677089734
+  }
+}

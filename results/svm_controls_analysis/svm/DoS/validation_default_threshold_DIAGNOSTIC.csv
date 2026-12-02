@@ -1,0 +1,3 @@
+family,question,seed,split,policy,threshold,rows,normal_rows,unseen_rows,seen_attack_rows,unseen_recall,seen_recall,fpr,accuracy,binary_f1,average_precision,tn,fp,fn,tp
+DoS,Q1,42,validation,DIAGNOSTIC_ONLY_default_score_0,0.0,31030,10741,0,20289,,0.950515057420277,0.10222511870403128,0.9322591040928134,0.9483182533438238,0.9912106782402825,9643,1098,1004,19285
+DoS,Q2,42,validation,DIAGNOSTIC_ONLY_default_score_0,0.0,31030,10741,0,20289,,0.9508107841687614,0.11237314961363001,0.9289397357396069,0.9459386569250006,0.9902344440501987,9534,1207,998,19291

@@ -1,0 +1,2 @@
+excluded_family,test_attacks,Q1_unseen_recall_pct,Q2_unseen_recall_pct,change_Q2_minus_Q1_pp,Q1_seen_recall_pct,Q2_seen_recall_pct,Q1_FPR_pct,Q2_FPR_pct,paired_ci95_low_pp,paired_ci95_high_pp
+Fuzzers,6062,24.89277466182778,24.4968657208842,-0.39590894094358176,95.15406162464986,93.98268398268398,4.489189189189189,4.648648648648648,-0.7209278013283958,-0.0323754959655706

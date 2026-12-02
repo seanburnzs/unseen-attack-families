@@ -1,0 +1,39 @@
+Python 3.12.14 | pandas 2.2.3 | numpy 2.3.5 | sklearn 1.7.2
+                train  validation   test
+attack_cat                              
+Normal          43520       10741  37000
+Generic         28550        7676  18871
+Exploits        25953        6664  11132
+Fuzzers         14069        3424   6062
+DoS              9482        2378   4089
+Reconnaissance   6458        1622   3496
+Analysis         1453         369    677
+Backdoor         1168         293    583
+Shellcode         897         213    378
+Worms             101          28     44
+Excluded attack families: ['DoS']
+Planned fits including selection: 4
+Evaluation mode: full test
+Shared full test rows: 82332
+[1/1] Exclude DoS: train=122,169, validation=31,030
+  Select candidate 1: {'C': 1.0, 'gamma': 'scale'}
+  Select candidate 2: {'C': 10.0, 'gamma': 'scale'}
+  Selected: {'C': 1.0, 'gamma': 'scale'}
+  Start fit: DoS, Q1, seed=42
+  Fit complete: 722.1s. Validation scoring...
+  Test scoring...
+  DoS Q1: unseen=83.20%, seen=76.69%, FPR=3.53%
+  Start fit: DoS, Q2, seed=42
+  Fit complete: 677.9s. Validation scoring...
+  Test scoring...
+  DoS Q2: unseen=83.25%, seen=66.14%, FPR=4.32%
+  family question  seed       split  threshold   rows  normal_rows  unseen_rows  seen_attack_rows  unseen_recall  seen_recall       fpr  accuracy  binary_f1  average_precision     tn    fp     fn     tp
+0    DoS       Q1    42  validation   1.149332  31030        10741            0             20289            NaN     0.783429  0.009962  0.854947   0.875975           0.991211  10634   107   4394  15895
+1    DoS       Q1    42        test   1.149332  82332        37000         4089             41243       0.831988     0.766870  0.035324  0.858998   0.857853           0.967539  35693  1307  10302  35030
+2    DoS       Q2    42  validation   1.142947  31030        10741            0             20289            NaN     0.761940  0.009962  0.840896   0.862307           0.990234  10634   107   4830  15459
+3    DoS       Q2    42        test   1.142947  82332        37000         4089             41243       0.832477     0.661446  0.043162  0.802689   0.790692           0.949062  35403  1597  14648  30684
+All requested experiments completed
+  excluded_family  test_attacks  Q1_unseen_recall_pct  Q2_unseen_recall_pct  change_Q2_minus_Q1_pp  Q1_seen_recall_pct  Q2_seen_recall_pct  Q1_FPR_pct  Q2_FPR_pct  paired_ci95_low_pp  paired_ci95_high_pp
+0             DoS          4089                  83.2                 83.25                   0.05               76.69               66.14        3.53        4.32               -1.32                 1.29
+Results: strengthen_20261120/svm/DoS
+ZIP: strengthen_20261120/svm/DoS_bundle.zip

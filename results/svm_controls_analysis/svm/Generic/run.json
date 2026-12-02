@@ -1,0 +1,210 @@
+{
+  "arguments": {
+    "data": "/var/folders/28/__3_5r5n41s_g72gd91xnmc80000gn/T/svm_data_79fbfoju/data",
+    "family": [
+      "Generic"
+    ],
+    "families": [
+      "Generic"
+    ],
+    "target_fpr": 0.01,
+    "evaluate": true,
+    "run_mode": "all_families_paired",
+    "questions": [
+      "Q1",
+      "Q2"
+    ]
+  },
+  "seeds": [
+    42
+  ],
+  "selections": [
+    {
+      "family": "Generic",
+      "C": 1.0,
+      "gamma": "scale",
+      "selection_seed": 42,
+      "validation_candidates": [
+        {
+          "parameters": {
+            "C": 1.0,
+            "gamma": "scale"
+          },
+          "seen_recall": 0.6610633046494564,
+          "threshold": 1.2069127339111219
+        },
+        {
+          "parameters": {
+            "C": 10.0,
+            "gamma": "scale"
+          },
+          "seen_recall": 0.4866253085184444,
+          "threshold": 1.3701403141720798
+        }
+      ]
+    }
+  ],
+  "paired_intervals": [
+    {
+      "family": "Generic",
+      "metric": "unseen_recall_Q2_minus_Q1",
+      "difference": -0.1294578983625669,
+      "ci95_low": -0.14755706352721967,
+      "ci95_high": -0.11246801245951818,
+      "groups": 3657,
+      "bootstrap_repeats": 1000,
+      "limitation": "Exact-vector groups only; related sessions may remain dependent."
+    }
+  ],
+  "model": {
+    "class": "SVC",
+    "kernel": "rbf",
+    "candidates": [
+      {
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      {
+        "C": 10.0,
+        "gamma": "scale"
+      }
+    ],
+    "class_weight": "balanced",
+    "probability": false,
+    "cache_size": 512,
+    "score": "decision_function"
+  },
+  "selection_policy": "Q1 / first seed; maximize validation seen recall at calibrated FPR; first candidate wins ties; reuse for Q2",
+  "weighting_difference": "SVM balanced uses full training class counts; RF balanced_subsample uses each bootstrap sample",
+  "preprocessing": "Team categorical OneHotEncoder + training-fitted numeric StandardScaler",
+  "scaling_scope": "Numeric predictors only; one-hot indicators remain 0/1",
+  "revision": "SVM_Mac_Final_RF_Aligned_v2",
+  "python": "3.12.14",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "scikit_learn": "1.7.2",
+  "timings": [
+    {
+      "phase": "selection",
+      "family": "Generic",
+      "question": "Q1",
+      "seed": 42,
+      "candidate": 1,
+      "C": 1.0,
+      "gamma": "scale",
+      "train_rows": 103101,
+      "validation_rows": 25732,
+      "test_rows": 0,
+      "fit_seconds": 959.6497824170074,
+      "validation_predict_seconds": 67.99957845799509,
+      "test_predict_seconds": null,
+      "run_seconds": 1027.675023208998
+    },
+    {
+      "phase": "selection",
+      "family": "Generic",
+      "question": "Q1",
+      "seed": 42,
+      "candidate": 2,
+      "C": 10.0,
+      "gamma": "scale",
+      "train_rows": 103101,
+      "validation_rows": 25732,
+      "test_rows": 0,
+      "fit_seconds": 835.388709625011,
+      "validation_predict_seconds": 54.64988900000753,
+      "test_predict_seconds": null,
+      "run_seconds": 890.0971672919986
+    },
+    {
+      "phase": "evaluation",
+      "family": "Generic",
+      "question": "Q1",
+      "seed": 42,
+      "candidate": null,
+      "C": 1.0,
+      "gamma": "scale",
+      "train_rows": 103101,
+      "validation_rows": 25732,
+      "test_rows": 82332,
+      "fit_seconds": 623.0076102919993,
+      "validation_predict_seconds": 62.769347459005076,
+      "test_predict_seconds": 206.40604608399735,
+      "run_seconds": 892.2369088750129
+    },
+    {
+      "phase": "evaluation",
+      "family": "Generic",
+      "question": "Q2",
+      "seed": 42,
+      "candidate": null,
+      "C": 1.0,
+      "gamma": "scale",
+      "train_rows": 103101,
+      "validation_rows": 25732,
+      "test_rows": 82332,
+      "fit_seconds": 599.2363663750002,
+      "validation_predict_seconds": 61.66281395799888,
+      "test_predict_seconds": 180.5892315000092,
+      "run_seconds": 841.548869249993
+    }
+  ],
+  "data_manifest_sha256": "04ee5e4362a3debdbe7daeecd86cfe80740fc6913b16e96e770ff5de1afd08f9",
+  "reference_rf_script_sha256": "a6ca9fd289e95ea91b337a83ae268c7b85f1fd4f3b2e74a1bcf239a1918cbdbd",
+  "note": "1% is a planning target on validation normals, not a guaranteed test FPR. Two predeclared candidates selected using validation only. Decision scores are not probabilities. Seed changes do not randomize this deterministic SVC. All requested families use Q1/Q2. One seed by default because SVC is deterministic. ",
+  "mac_identity": {
+    "script_sha256": "e06b69532374284ec79c9ae5b0274cbfd968630e4ca526fe83c1582efe032225",
+    "data_zip_sha256": "7218d5dbb80f987cf5e0c373ce0b6c6e27f977af21919a7f302cc0734767c596",
+    "manifest_sha256": "04ee5e4362a3debdbe7daeecd86cfe80740fc6913b16e96e770ff5de1afd08f9",
+    "families": [
+      "Generic"
+    ],
+    "questions": [
+      "Q1",
+      "Q2"
+    ],
+    "seeds": [
+      42
+    ],
+    "target_fpr": 0.01,
+    "evaluate": true,
+    "candidates": [
+      {
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      {
+        "C": 10.0,
+        "gamma": "scale"
+      }
+    ],
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.7.2",
+    "scipy": "1.18.1"
+  },
+  "timing_definitions": {
+    "fit_seconds": "Training-fitted preprocessing and estimator fit; same scope as RF.",
+    "validation_predict_seconds": "Input column selection, preprocessing and batch decision_function only; same scope as RF prediction.",
+    "test_predict_seconds": "Input column selection, preprocessing and batch decision_function only; same scope as RF prediction.",
+    "run_seconds": "Construction, fit, calibration and metrics; excludes extra diagnostics and checkpoint writes.",
+    "resume": "Stored durations refer to original completed work, not checkpoint loading."
+  },
+  "status": "completed",
+  "completed_models": [
+    {
+      "family": "Generic",
+      "question": "Q1",
+      "seed": 42
+    },
+    {
+      "family": "Generic",
+      "question": "Q2",
+      "seed": 42
+    }
+  ],
+  "completed_families": [
+    "Generic"
+  ]
+}

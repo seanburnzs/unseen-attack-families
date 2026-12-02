@@ -1,0 +1,2 @@
+excluded_family,test_attacks,Q1_unseen_recall_pct,Q2_unseen_recall_pct,change_Q2_minus_Q1_pp,Q1_seen_recall_pct,Q2_seen_recall_pct,Q1_FPR_pct,Q2_FPR_pct,paired_ci95_low_pp,paired_ci95_high_pp
+Reconnaissance,3496,65.90389016018307,59.754004576659035,-6.1498855835240285,81.13108327756,73.94349364183957,3.6837837837837837,4.1000000000000005,-7.464861655181901,-4.848699637897319

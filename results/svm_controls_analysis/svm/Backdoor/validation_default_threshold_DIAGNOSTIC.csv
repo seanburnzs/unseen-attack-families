@@ -1,0 +1,3 @@
+family,question,seed,split,policy,threshold,rows,normal_rows,unseen_rows,seen_attack_rows,unseen_recall,seen_recall,fpr,accuracy,binary_f1,average_precision,tn,fp,fn,tp
+Backdoor,Q1,42,validation,DIAGNOSTIC_ONLY_default_score_0,0.0,33115,10741,0,22374,,0.9489586126754268,0.09123917698538311,0.9359202778197192,0.95240658502669,0.9923456028539792,9761,980,1142,21232
+Backdoor,Q2,42,validation,DIAGNOSTIC_ONLY_default_score_0,0.0,33115,10741,0,22374,,0.9485116653258246,0.09915277907085002,0.9330514872414314,0.9503593739504266,0.9915567923602234,9676,1065,1152,21222

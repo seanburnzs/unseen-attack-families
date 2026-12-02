@@ -1,0 +1,59 @@
+{
+  "metrics": [
+    {
+      "family": "Backdoor",
+      "question": "Q2",
+      "seed": 43,
+      "split": "validation",
+      "threshold": 0.6109378337860107,
+      "rows": 33115,
+      "normal_rows": 10741,
+      "unseen_rows": 0,
+      "seen_attack_rows": 22374,
+      "unseen_recall": null,
+      "seen_recall": 0.8146956288549209,
+      "fpr": 0.009961828507587749,
+      "accuracy": 0.87156877547939,
+      "binary_f1": 0.8955267876882262,
+      "average_precision": 0.9923658571529099,
+      "tn": 10634,
+      "fp": 107,
+      "fn": 4146,
+      "tp": 18228
+    },
+    {
+      "family": "Backdoor",
+      "question": "Q2",
+      "seed": 43,
+      "split": "test",
+      "threshold": 0.6109378337860107,
+      "rows": 82332,
+      "normal_rows": 37000,
+      "unseen_rows": 583,
+      "seen_attack_rows": 44749,
+      "unseen_recall": 0.9416809605488851,
+      "seen_recall": 0.8391919372499944,
+      "fpr": 0.016756756756756756,
+      "accuracy": 0.9046543263858524,
+      "binary_f1": 0.9066076569824161,
+      "average_precision": 0.9818552094374546,
+      "tn": 36380,
+      "fp": 620,
+      "fn": 7230,
+      "tp": 38102,
+      "roc_auc": 0.9750468993324922,
+      "precision": 0.983988430349672,
+      "attack_recall": 0.8405100150004412
+    }
+  ],
+  "training": {
+    "best_epoch": 14,
+    "epochs_run": 19,
+    "fit_seconds": 217.4121164160315,
+    "parameters": 330049,
+    "family": "Backdoor",
+    "question": "Q2",
+    "seed": 43,
+    "test_transform_predict_seconds": 1.7422492079786025
+  }
+}

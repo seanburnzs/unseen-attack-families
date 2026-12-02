@@ -1,0 +1,22 @@
+{
+  "arguments": {
+    "data": "data",
+    "output": "strengthen_20261120/knn_control",
+    "family": "NONE",
+    "seeds": "42,43,44",
+    "neighbors": 11,
+    "jobs": 2,
+    "evaluate": true,
+    "resume": false
+  },
+  "script_sha256": "cc1dd669ce0ed781e3910b1ba237e643a827235b6dcc242948e0f3d1c91fb878",
+  "rf_helper_sha256": "a6ca9fd289e95ea91b337a83ae268c7b85f1fd4f3b2e74a1bcf239a1918cbdbd",
+  "manifest_sha256": "04ee5e4362a3debdbe7daeecd86cfe80740fc6913b16e96e770ff5de1afd08f9",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.7.2",
+  "platform": "macOS-27.3-arm64-arm-64bit",
+  "started_utc": "2026-11-20T17:11:24.492788+00:00",
+  "provenance": "New reconstruction; k=11 inferred from old uniform vote increments, not verified original setting. StandardScaler chosen explicitly. Seeds are repeat labels: deterministic KNN has no random_state and uses a fixed split and row order."
+}

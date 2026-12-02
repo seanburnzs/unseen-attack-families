@@ -1,0 +1,14 @@
+[
+  {
+    "weights": "uniform",
+    "seen_recall": 0.7948958612675426,
+    "threshold": 0.9090909090909091,
+    "seconds": 7.138721249997616
+  },
+  {
+    "weights": "distance",
+    "seen_recall": 0.8035219451148655,
+    "threshold": 0.9231940589472869,
+    "seconds": 7.171363791974727
+  }
+]

@@ -1,0 +1,39 @@
+Python 3.12.14 | pandas 2.2.3 | numpy 2.3.5 | sklearn 1.7.2
+                train  validation   test
+attack_cat                              
+Normal          43520       10741  37000
+Generic         28550        7676  18871
+Exploits        25953        6664  11132
+Fuzzers         14069        3424   6062
+DoS              9482        2378   4089
+Reconnaissance   6458        1622   3496
+Analysis         1453         369    677
+Backdoor         1168         293    583
+Shellcode         897         213    378
+Worms             101          28     44
+Excluded attack families: ['Fuzzers']
+Planned fits including selection: 4
+Evaluation mode: full test
+Shared full test rows: 82332
+[1/1] Exclude Fuzzers: train=117,582, validation=29,984
+  Select candidate 1: {'C': 1.0, 'gamma': 'scale'}
+  Select candidate 2: {'C': 10.0, 'gamma': 'scale'}
+  Selected: {'C': 10.0, 'gamma': 'scale'}
+  Start fit: Fuzzers, Q1, seed=42
+  Fit complete: 332.6s. Validation scoring...
+  Test scoring...
+  Fuzzers Q1: unseen=24.89%, seen=95.15%, FPR=4.49%
+  Start fit: Fuzzers, Q2, seed=42
+  Fit complete: 371.5s. Validation scoring...
+  Test scoring...
+  Fuzzers Q2: unseen=24.50%, seen=93.98%, FPR=4.65%
+    family question  seed       split  threshold   rows  normal_rows  unseen_rows  seen_attack_rows  unseen_recall  seen_recall       fpr  accuracy  binary_f1  average_precision     tn    fp    fn     tp
+0  Fuzzers       Q1    42  validation   0.769899  29984        10741            0             19243            NaN     0.953126  0.009962  0.966349   0.973230           0.998018  10634   107   902  18341
+1  Fuzzers       Q1    42        test   0.769899  82332        37000         6062             39270       0.248928     0.951541  0.044892  0.901411   0.905472           0.967455  35339  1661  6456  38876
+2  Fuzzers       Q2    42  validation   0.817371  29984        10741            0             19243            NaN     0.946630  0.009869  0.962213   0.969839           0.997892  10635   106  1027  18216
+3  Fuzzers       Q2    42        test   0.817371  82332        37000         6062             39270       0.244969     0.939827  0.046486  0.894816   0.898647           0.962406  35280  1720  6940  38392
+All requested experiments completed
+  excluded_family  test_attacks  Q1_unseen_recall_pct  Q2_unseen_recall_pct  change_Q2_minus_Q1_pp  Q1_seen_recall_pct  Q2_seen_recall_pct  Q1_FPR_pct  Q2_FPR_pct  paired_ci95_low_pp  paired_ci95_high_pp
+0         Fuzzers          6062                 24.89                  24.5                   -0.4               95.15               93.98        4.49        4.65               -0.72                -0.03
+Results: strengthen_20261120/svm/Fuzzers
+ZIP: strengthen_20261120/svm/Fuzzers_bundle.zip

@@ -1,0 +1,11 @@
+attack_cat,train,validation,test
+Normal,43520,10741,37000
+Generic,28550,7676,18871
+Exploits,25953,6664,11132
+Fuzzers,14069,3424,6062
+DoS,9482,2378,4089
+Reconnaissance,6458,1622,3496
+Analysis,1453,369,677
+Backdoor,1168,293,583
+Shellcode,897,213,378
+Worms,101,28,44

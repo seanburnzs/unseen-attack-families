@@ -1,0 +1,2 @@
+excluded_family,test_attacks,Q1_unseen_recall_pct,Q2_unseen_recall_pct,change_Q2_minus_Q1_pp,Q1_seen_recall_pct,Q2_seen_recall_pct,Q1_FPR_pct,Q2_FPR_pct,paired_ci95_low_pp,paired_ci95_high_pp
+Generic,18871,29.01277091834031,16.066981082083622,-12.945789836256688,61.796606326291524,61.346887872718334,3.3027027027027027,4.294594594594595,-14.755706352721967,-11.246801245951819

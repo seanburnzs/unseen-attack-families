@@ -1,0 +1,10 @@
+family,metric,difference,ci95_low,ci95_high,groups,bootstrap_repeats,limitation
+Analysis,unseen_recall_Q2_minus_Q1,0.0,0.0,0.0,446,1000,Exact-vector groups only; related sessions may remain dependent.
+Backdoor,unseen_recall_Q2_minus_Q1,0.009148084619782733,0.0005756310500982258,0.017483282916733005,346,1000,Exact-vector groups only; related sessions may remain dependent.
+DoS,unseen_recall_Q2_minus_Q1,0.008070432868672046,0.003417925385205668,0.012568271015122203,1718,1000,Exact-vector groups only; related sessions may remain dependent.
+Exploits,unseen_recall_Q2_minus_Q1,0.03147083483051862,0.02692528692819615,0.0364254301030002,7609,1000,Exact-vector groups only; related sessions may remain dependent.
+Fuzzers,unseen_recall_Q2_minus_Q1,-0.0018695699989002541,-0.005716352500823403,0.002146360216470714,4838,1000,Exact-vector groups only; related sessions may remain dependent.
+Generic,unseen_recall_Q2_minus_Q1,-0.02315722537226432,-0.028557673781865328,-0.01839972767046679,3657,1000,Exact-vector groups only; related sessions may remain dependent.
+Reconnaissance,unseen_recall_Q2_minus_Q1,-3.8108341806355485e-19,-0.0018798830210762832,0.0016512230954403844,2703,1000,Exact-vector groups only; related sessions may remain dependent.
+Shellcode,unseen_recall_Q2_minus_Q1,0.034391534391534404,0.008796296296296306,0.05996472663139331,378,1000,Exact-vector groups only; related sessions may remain dependent.
+Worms,unseen_recall_Q2_minus_Q1,0.0,0.0,0.0,44,1000,Exact-vector groups only; related sessions may remain dependent.

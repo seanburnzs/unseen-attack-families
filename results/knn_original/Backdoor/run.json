@@ -1,0 +1,64 @@
+{
+  "arguments": {
+    "data": "data",
+    "family": "Backdoor",
+    "seeds": "42,43,44",
+    "neighbors": 11,
+    "jobs": 2,
+    "target_fpr": 0.01,
+    "evaluate": true,
+    "output": "knn_original_20261201/Backdoor"
+  },
+  "timing": {
+    "started_utc": "2026-12-01T20:06:29.343413+00:00",
+    "finished_utc": "2026-12-01T21:25:29.751239+00:00",
+    "total_wall_seconds": 3794.925732708012,
+    "platform": "macOS-27.3-arm64-arm-64bit",
+    "machine": "arm64",
+    "logical_cpus": 14,
+    "definitions": "perf_counter wall seconds. Fit includes training-fitted encoding and KNN fitting; prediction includes input column selection, encoding and batch predict_proba. Run includes model construction, fit, calibration and metrics, excluding shared loading, bootstrap and output writes. Family includes selection, six evaluations, bootstrap and incremental timing writes. Total includes loading and result preparation, excludes final run.json write. Times depend on concurrent system load."
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "selections": [
+    {
+      "family": "Backdoor",
+      "n_neighbors": 11,
+      "weights": "distance",
+      "validation_candidates": [
+        [
+          0.7950299454724233,
+          11,
+          "uniform"
+        ],
+        [
+          0.803611334584786,
+          11,
+          "distance"
+        ]
+      ]
+    }
+  ],
+  "paired_intervals": [
+    {
+      "family": "Backdoor",
+      "metric": "unseen_recall_Q2_minus_Q1",
+      "difference": -0.0017152658662092624,
+      "ci95_low": -0.01709621993127148,
+      "ci95_high": 0.010667948533639995,
+      "groups": 346,
+      "bootstrap_repeats": 1000,
+      "limitation": "Exact-vector groups only; related sessions may remain dependent."
+    }
+  ],
+  "python": "3.12.14",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "scikit_learn": "1.7.2",
+  "data_manifest_sha256": "04ee5e4362a3debdbe7daeecd86cfe80740fc6913b16e96e770ff5de1afd08f9",
+  "script_sha256": "957350ef047c1da57a789ebeb6338f338e8062f15ffd7d99afaf996a13e66b94",
+  "note": "1% is a planning target on validation normals, not a guaranteed test FPR. Validation deliberately excludes the requested family, so unseen_recall=None is expected there. KNN probabilities are discrete and strict thresholding can yield zero positives when the calibrated threshold ties the maximum normal probability. KNeighborsClassifier is deterministic; the seed values do not create different KNN fits. Inspect test FPR differences before attributing recall differences to better detection."
+}

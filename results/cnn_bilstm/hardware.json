@@ -1,0 +1,9 @@
+{
+  "processor": "Apple M4 Max",
+  "unified_memory_bytes": 38654705664,
+  "unified_memory_GiB": 36,
+  "training_device": "Apple GPU through PyTorch MPS",
+  "torch_cpu_threads": 4,
+  "source": "sysctl machdep.cpu.brand_string and hw.memsize; run arguments",
+  "timing_note": "fit_seconds includes training, per-epoch validation, checkpoint selection and learning-curve writes. Test timing includes preprocessing and prediction. Other system activity and thermal conditions were not controlled."
+}

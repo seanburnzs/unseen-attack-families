@@ -1,0 +1,39 @@
+Python 3.12.14 | pandas 2.2.3 | numpy 2.3.5 | sklearn 1.7.2
+                train  validation   test
+attack_cat                              
+Normal          43520       10741  37000
+Generic         28550        7676  18871
+Exploits        25953        6664  11132
+Fuzzers         14069        3424   6062
+DoS              9482        2378   4089
+Reconnaissance   6458        1622   3496
+Analysis         1453         369    677
+Backdoor         1168         293    583
+Shellcode         897         213    378
+Worms             101          28     44
+Excluded attack families: ['Backdoor']
+Planned fits including selection: 4
+Evaluation mode: full test
+Shared full test rows: 82332
+[1/1] Exclude Backdoor: train=130,483, validation=33,115
+  Select candidate 1: {'C': 1.0, 'gamma': 'scale'}
+  Select candidate 2: {'C': 10.0, 'gamma': 'scale'}
+  Selected: {'C': 1.0, 'gamma': 'scale'}
+  Start fit: Backdoor, Q1, seed=42
+  Fit complete: 769.5s. Validation scoring...
+  Test scoring...
+  Backdoor Q1: unseen=72.73%, seen=78.58%, FPR=3.75%
+  Start fit: Backdoor, Q2, seed=42
+  Fit complete: 572.7s. Validation scoring...
+  Test scoring...
+  Backdoor Q2: unseen=55.23%, seen=66.57%, FPR=4.11%
+     family question  seed       split  threshold   rows  normal_rows  unseen_rows  seen_attack_rows  unseen_recall  seen_recall       fpr  accuracy  binary_f1  average_precision     tn    fp     fn     tp
+0  Backdoor       Q1    42  validation   1.112721  33115        10741            0             22374            NaN     0.800349  0.009962  0.861875   0.886749           0.992346  10634   107   4467  17907
+1  Backdoor       Q1    42        test   1.112721  82332        37000          583             44749       0.727273     0.785805  0.037541  0.864779   0.864741           0.967600  35611  1389   9744  35588
+2  Backdoor       Q2    42  validation   1.129104  33115        10741            0             22374            NaN     0.780772  0.009962  0.848649   0.874543           0.991557  10634   107   4905  17469
+3  Backdoor       Q2    42        test   1.129104  82332        37000          583             44749       0.552316     0.665736  0.041108  0.796677   0.782501           0.948716  35479  1521  15219  30113
+All requested experiments completed
+  excluded_family  test_attacks  Q1_unseen_recall_pct  Q2_unseen_recall_pct  change_Q2_minus_Q1_pp  Q1_seen_recall_pct  Q2_seen_recall_pct  Q1_FPR_pct  Q2_FPR_pct  paired_ci95_low_pp  paired_ci95_high_pp
+0        Backdoor           583                 72.73                 55.23                  -17.5               78.58               66.57        3.75        4.11              -21.89                -12.9
+Results: strengthen_20261120/svm/Backdoor
+ZIP: strengthen_20261120/svm/Backdoor_bundle.zip

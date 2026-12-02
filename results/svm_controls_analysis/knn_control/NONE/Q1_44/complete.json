@@ -1,0 +1,57 @@
+{
+  "metrics": [
+    {
+      "family": "NONE",
+      "question": "Q1",
+      "seed": 44,
+      "split": "validation",
+      "threshold": 0.9237473040064571,
+      "rows": 33408,
+      "normal_rows": 10741,
+      "unseen_rows": 0,
+      "seen_attack_rows": 22667,
+      "unseen_recall": null,
+      "seen_recall": 0.8038558256496228,
+      "fpr": 0.009961828507587749,
+      "accuracy": 0.8637152777777778,
+      "binary_f1": 0.8889376753262593,
+      "average_precision": 0.9894909457192479,
+      "tn": 10634,
+      "fp": 107,
+      "fn": 4446,
+      "tp": 18221
+    },
+    {
+      "family": "NONE",
+      "question": "Q1",
+      "seed": 44,
+      "split": "test",
+      "threshold": 0.9237473040064571,
+      "rows": 82332,
+      "normal_rows": 37000,
+      "unseen_rows": 0,
+      "seen_attack_rows": 45332,
+      "unseen_recall": null,
+      "seen_recall": 0.8291714462190064,
+      "fpr": 0.036459459459459456,
+      "accuracy": 0.8895569159014721,
+      "binary_f1": 0.892095551151669,
+      "average_precision": 0.9525038798177144,
+      "tn": 35651,
+      "fp": 1349,
+      "fn": 7744,
+      "tp": 37588
+    }
+  ],
+  "timing": {
+    "family": "NONE",
+    "question": "Q1",
+    "seed": 44,
+    "weights": "distance",
+    "n_neighbors": 11,
+    "fit_seconds": 0.44464258299558423,
+    "validation_predict_seconds": 31.71270266600186,
+    "test_predict_seconds": 77.93407845799811,
+    "total_seconds": 110.3484161249944
+  }
+}

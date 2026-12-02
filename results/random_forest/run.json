@@ -1,0 +1,271 @@
+{
+  "arguments": {
+    "data": "data",
+    "family": "all",
+    "seeds": "42,43,44",
+    "trees": 200,
+    "jobs": 4,
+    "target_fpr": 0.01,
+    "evaluate": true,
+    "output": "final_results"
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "selections": [
+    {
+      "family": "Analysis",
+      "max_depth": 20,
+      "min_samples_leaf": 2,
+      "validation_candidates": [
+        [
+          0.880706789846623,
+          20,
+          2
+        ],
+        [
+          0.8796753072024397,
+          null,
+          1
+        ]
+      ]
+    },
+    {
+      "family": "Backdoor",
+      "max_depth": 20,
+      "min_samples_leaf": 2,
+      "validation_candidates": [
+        [
+          0.8748100473764191,
+          20,
+          2
+        ],
+        [
+          0.8722177527487261,
+          null,
+          1
+        ]
+      ]
+    },
+    {
+      "family": "DoS",
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "validation_candidates": [
+        [
+          0.8642614224456602,
+          20,
+          2
+        ],
+        [
+          0.8674651288875745,
+          null,
+          1
+        ]
+      ]
+    },
+    {
+      "family": "Exploits",
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "validation_candidates": [
+        [
+          0.8421545960132475,
+          20,
+          2
+        ],
+        [
+          0.8439042679497594,
+          null,
+          1
+        ]
+      ]
+    },
+    {
+      "family": "Fuzzers",
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "validation_candidates": [
+        [
+          0.9819155017408928,
+          20,
+          2
+        ],
+        [
+          0.9838902458036689,
+          null,
+          1
+        ]
+      ]
+    },
+    {
+      "family": "Generic",
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "validation_candidates": [
+        [
+          0.8140884530718431,
+          20,
+          2
+        ],
+        [
+          0.8170902541524915,
+          null,
+          1
+        ]
+      ]
+    },
+    {
+      "family": "Reconnaissance",
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "validation_candidates": [
+        [
+          0.8709907341411262,
+          20,
+          2
+        ],
+        [
+          0.8754573532905678,
+          null,
+          1
+        ]
+      ]
+    },
+    {
+      "family": "Shellcode",
+      "max_depth": 20,
+      "min_samples_leaf": 2,
+      "validation_candidates": [
+        [
+          0.8778836732876102,
+          20,
+          2
+        ],
+        [
+          0.8753451500846174,
+          null,
+          1
+        ]
+      ]
+    },
+    {
+      "family": "Worms",
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "validation_candidates": [
+        [
+          0.8771588851097664,
+          20,
+          2
+        ],
+        [
+          0.8804717522858784,
+          null,
+          1
+        ]
+      ]
+    }
+  ],
+  "paired_intervals": [
+    {
+      "family": "Analysis",
+      "metric": "unseen_recall_Q2_minus_Q1",
+      "difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "groups": 446,
+      "bootstrap_repeats": 1000,
+      "limitation": "Exact-vector groups only; related sessions may remain dependent."
+    },
+    {
+      "family": "Backdoor",
+      "metric": "unseen_recall_Q2_minus_Q1",
+      "difference": 0.006861063464837049,
+      "ci95_low": 0.0005747126436781611,
+      "ci95_high": 0.014418783240420351,
+      "groups": 346,
+      "bootstrap_repeats": 1000,
+      "limitation": "Exact-vector groups only; related sessions may remain dependent."
+    },
+    {
+      "family": "DoS",
+      "metric": "unseen_recall_Q2_minus_Q1",
+      "difference": -0.005950925246596559,
+      "ci95_low": -0.009005217742148044,
+      "ci95_high": -0.0028755052491887326,
+      "groups": 1718,
+      "bootstrap_repeats": 1000,
+      "limitation": "Exact-vector groups only; related sessions may remain dependent."
+    },
+    {
+      "family": "Exploits",
+      "metric": "unseen_recall_Q2_minus_Q1",
+      "difference": -0.01515151515151515,
+      "ci95_low": -0.01877768379743334,
+      "ci95_high": -0.011412432835367336,
+      "groups": 7609,
+      "bootstrap_repeats": 1000,
+      "limitation": "Exact-vector groups only; related sessions may remain dependent."
+    },
+    {
+      "family": "Fuzzers",
+      "metric": "unseen_recall_Q2_minus_Q1",
+      "difference": 0.0039041020565269997,
+      "ci95_low": 0.001161435368974981,
+      "ci95_high": 0.007066154516384762,
+      "groups": 4838,
+      "bootstrap_repeats": 1000,
+      "limitation": "Exact-vector groups only; related sessions may remain dependent."
+    },
+    {
+      "family": "Generic",
+      "metric": "unseen_recall_Q2_minus_Q1",
+      "difference": -0.03479766131453906,
+      "ci95_low": -0.04471140536025329,
+      "ci95_high": -0.026235830968118035,
+      "groups": 3657,
+      "bootstrap_repeats": 1000,
+      "limitation": "Exact-vector groups only; related sessions may remain dependent."
+    },
+    {
+      "family": "Reconnaissance",
+      "metric": "unseen_recall_Q2_minus_Q1",
+      "difference": 0.033943554538520215,
+      "ci95_low": 0.022893020787263813,
+      "ci95_high": 0.047098179828282405,
+      "groups": 2703,
+      "bootstrap_repeats": 1000,
+      "limitation": "Exact-vector groups only; related sessions may remain dependent."
+    },
+    {
+      "family": "Shellcode",
+      "metric": "unseen_recall_Q2_minus_Q1",
+      "difference": 0.007054673721340387,
+      "ci95_low": -0.007936507936507938,
+      "ci95_high": 0.022045855379188708,
+      "groups": 378,
+      "bootstrap_repeats": 1000,
+      "limitation": "Exact-vector groups only; related sessions may remain dependent."
+    },
+    {
+      "family": "Worms",
+      "metric": "unseen_recall_Q2_minus_Q1",
+      "difference": -0.007575757575757575,
+      "ci95_low": -0.022727272727272728,
+      "ci95_high": 0.0,
+      "groups": 44,
+      "bootstrap_repeats": 1000,
+      "limitation": "Exact-vector groups only; related sessions may remain dependent."
+    }
+  ],
+  "python": "3.12.14",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "scikit_learn": "1.7.2",
+  "data_manifest_sha256": "04ee5e4362a3debdbe7daeecd86cfe80740fc6913b16e96e770ff5de1afd08f9",
+  "script_sha256": "2e95a7d293b3087f5fbb5ccba76217c2304d61b67a95bfaded1315253ef156ca",
+  "note": "1% is a planning target on validation normals, not a guaranteed test FPR. Inspect test FPR differences before attributing recall differences to better detection."
+}

@@ -1,0 +1,39 @@
+Python 3.12.14 | pandas 2.2.3 | numpy 2.3.5 | sklearn 1.7.2
+                train  validation   test
+attack_cat                              
+Normal          43520       10741  37000
+Generic         28550        7676  18871
+Exploits        25953        6664  11132
+Fuzzers         14069        3424   6062
+DoS              9482        2378   4089
+Reconnaissance   6458        1622   3496
+Analysis         1453         369    677
+Backdoor         1168         293    583
+Shellcode         897         213    378
+Worms             101          28     44
+Excluded attack families: ['Reconnaissance']
+Planned fits including selection: 4
+Evaluation mode: full test
+Shared full test rows: 82332
+[1/1] Exclude Reconnaissance: train=125,193, validation=31,786
+  Select candidate 1: {'C': 1.0, 'gamma': 'scale'}
+  Select candidate 2: {'C': 10.0, 'gamma': 'scale'}
+  Selected: {'C': 10.0, 'gamma': 'scale'}
+  Start fit: Reconnaissance, Q1, seed=42
+  Fit complete: 782.9s. Validation scoring...
+  Test scoring...
+  Reconnaissance Q1: unseen=65.90%, seen=81.13%, FPR=3.68%
+  Start fit: Reconnaissance, Q2, seed=42
+  Fit complete: 680.4s. Validation scoring...
+  Test scoring...
+  Reconnaissance Q2: unseen=59.75%, seen=73.94%, FPR=4.10%
+           family question  seed       split  threshold   rows  normal_rows  unseen_rows  seen_attack_rows  unseen_recall  seen_recall       fpr  accuracy  binary_f1  average_precision     tn    fp     fn     tp
+0  Reconnaissance       Q1    42  validation   1.126862  31786        10741            0             21045            NaN     0.829271  0.009962  0.883597   0.904155           0.992870  10634   107   3593  17452
+1  Reconnaissance       Q1    42        test   1.126862  82332        37000         3496             41836       0.659039     0.811311  0.036838  0.873087   0.874019           0.970417  35637  1363   9086  36246
+2  Reconnaissance       Q2    42  validation   1.159600  31786        10741            0             21045            NaN     0.804942  0.009962  0.867489   0.889426           0.992157  10634   107   4105  16940
+3  Reconnaissance       Q2    42        test   1.159600  82332        37000         3496             41836       0.597540     0.739435  0.041000  0.832082   0.826913           0.957496  35483  1517  12308  33024
+All requested experiments completed
+  excluded_family  test_attacks  Q1_unseen_recall_pct  Q2_unseen_recall_pct  change_Q2_minus_Q1_pp  Q1_seen_recall_pct  Q2_seen_recall_pct  Q1_FPR_pct  Q2_FPR_pct  paired_ci95_low_pp  paired_ci95_high_pp
+0  Reconnaissance          3496                  65.9                 59.75                  -6.15               81.13               73.94        3.68         4.1               -7.46                -4.85
+Results: strengthen_20261120/svm/Reconnaissance
+ZIP: strengthen_20261120/svm/Reconnaissance_bundle.zip

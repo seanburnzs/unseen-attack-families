@@ -1,0 +1,59 @@
+{
+  "metrics": [
+    {
+      "family": "Worms",
+      "question": "Q1",
+      "seed": 42,
+      "split": "validation",
+      "threshold": 0.5774587988853455,
+      "rows": 33380,
+      "normal_rows": 10741,
+      "unseen_rows": 0,
+      "seen_attack_rows": 22639,
+      "unseen_recall": null,
+      "seen_recall": 0.8196916824948098,
+      "fpr": 0.009961828507587749,
+      "accuracy": 0.8745056920311564,
+      "binary_f1": 0.8985787957291238,
+      "average_precision": 0.9923605093538489,
+      "tn": 10634,
+      "fp": 107,
+      "fn": 4082,
+      "tp": 18557
+    },
+    {
+      "family": "Worms",
+      "question": "Q1",
+      "seed": 42,
+      "split": "test",
+      "threshold": 0.5774587988853455,
+      "rows": 82332,
+      "normal_rows": 37000,
+      "unseen_rows": 44,
+      "seen_attack_rows": 45288,
+      "unseen_recall": 0.7727272727272727,
+      "seen_recall": 0.848260024730613,
+      "fpr": 0.015756756756756758,
+      "accuracy": 0.9093305154739348,
+      "binary_f1": 0.9115154388668286,
+      "average_precision": 0.9817675517339345,
+      "tn": 36417,
+      "fp": 583,
+      "fn": 6882,
+      "tp": 38450,
+      "roc_auc": 0.9746240511445886,
+      "precision": 0.9850639202725898,
+      "attack_recall": 0.8481867113738639
+    }
+  ],
+  "training": {
+    "best_epoch": 24,
+    "epochs_run": 29,
+    "fit_seconds": 163.37286904198118,
+    "parameters": 330049,
+    "family": "Worms",
+    "question": "Q1",
+    "seed": 42,
+    "test_transform_predict_seconds": 0.9153166249743663
+  }
+}

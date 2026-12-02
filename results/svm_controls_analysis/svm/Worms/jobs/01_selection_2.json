@@ -1,0 +1,33 @@
+{
+  "key": [
+    "Worms",
+    2,
+    42,
+    {
+      "C": 10.0,
+      "gamma": "scale"
+    }
+  ],
+  "parameters": {
+    "C": 10.0,
+    "gamma": "scale"
+  },
+  "seen_recall": 0.7945138919563585,
+  "threshold": 1.2606452668970292,
+  "timing": {
+    "phase": "selection",
+    "family": "Worms",
+    "question": "Q1",
+    "seed": 42,
+    "candidate": 2,
+    "C": 10.0,
+    "gamma": "scale",
+    "train_rows": 131550,
+    "validation_rows": 33380,
+    "test_rows": 0,
+    "fit_seconds": 950.5140804170078,
+    "validation_predict_seconds": 84.93857229199784,
+    "test_predict_seconds": null,
+    "run_seconds": 1035.4822970410023
+  }
+}

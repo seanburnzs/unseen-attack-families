@@ -1,0 +1,33 @@
+{
+  "key": [
+    "Analysis",
+    1,
+    42,
+    {
+      "C": 1.0,
+      "gamma": "scale"
+    }
+  ],
+  "parameters": {
+    "C": 1.0,
+    "gamma": "scale"
+  },
+  "seen_recall": 0.8051394743923221,
+  "threshold": 1.1022672548829635,
+  "timing": {
+    "phase": "selection",
+    "family": "Analysis",
+    "question": "Q1",
+    "seed": 42,
+    "candidate": 1,
+    "C": 1.0,
+    "gamma": "scale",
+    "train_rows": 130198,
+    "validation_rows": 33039,
+    "test_rows": 0,
+    "fit_seconds": 1107.5843550419959,
+    "validation_predict_seconds": 105.80480916700617,
+    "test_predict_seconds": null,
+    "run_seconds": 1213.4204445409996
+  }
+}

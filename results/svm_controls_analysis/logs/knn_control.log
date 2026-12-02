@@ -1,0 +1,9 @@
+NONE: train=131651, validation=33408
+selection {'weights': 'uniform', 'seen_recall': 0.7959588829576035, 'threshold': 0.9090909090909091, 'seconds': 28.225863125000615}
+selection {'weights': 'distance', 'seen_recall': 0.8038558256496228, 'threshold': 0.9237473040064571, 'seconds': 31.528371417007293}
+COMPLETE NONE Q1 seed 42: 112.1s
+COMPLETE NONE Q1 seed 43: 109.6s
+COMPLETE NONE Q1 seed 44: 110.3s
+COMPLETE NONE Q2 seed 42: 109.8s
+COMPLETE NONE Q2 seed 43: 111.8s
+COMPLETE NONE Q2 seed 44: 111.4s

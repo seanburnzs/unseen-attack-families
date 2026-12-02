@@ -1,0 +1,39 @@
+Python 3.12.14 | pandas 2.2.3 | numpy 2.3.5 | sklearn 1.7.2
+                train  validation   test
+attack_cat                              
+Normal          43520       10741  37000
+Generic         28550        7676  18871
+Exploits        25953        6664  11132
+Fuzzers         14069        3424   6062
+DoS              9482        2378   4089
+Reconnaissance   6458        1622   3496
+Analysis         1453         369    677
+Backdoor         1168         293    583
+Shellcode         897         213    378
+Worms             101          28     44
+Excluded attack families: ['Analysis']
+Planned fits including selection: 4
+Evaluation mode: full test
+Shared full test rows: 82332
+[1/1] Exclude Analysis: train=130,198, validation=33,039
+  Select candidate 1: {'C': 1.0, 'gamma': 'scale'}
+  Select candidate 2: {'C': 10.0, 'gamma': 'scale'}
+  Selected: {'C': 1.0, 'gamma': 'scale'}
+  Start fit: Analysis, Q1, seed=42
+  Fit complete: 761.3s. Validation scoring...
+  Test scoring...
+  Analysis Q1: unseen=73.12%, seen=79.02%, FPR=3.82%
+  Start fit: Analysis, Q2, seed=42
+  Fit complete: 573.9s. Validation scoring...
+  Test scoring...
+  Analysis Q2: unseen=59.68%, seen=67.36%, FPR=4.08%
+     family question  seed       split  threshold   rows  normal_rows  unseen_rows  seen_attack_rows  unseen_recall  seen_recall       fpr  accuracy  binary_f1  average_precision     tn    fp     fn     tp
+0  Analysis       Q1    42  validation   1.102267  33039        10741            0             22298            NaN     0.805139  0.009869  0.865280   0.889709           0.992532  10635   106   4345  17953
+1  Analysis       Q1    42        test   1.102267  82332        37000          677             44655       0.731167     0.790191  0.038189  0.866832   0.867145           0.968401  35587  1413   9551  35781
+2  Analysis       Q2    42  validation   1.117340  33039        10741            0             22298            NaN     0.785676  0.009962  0.852114   0.877617           0.991710  10634   107   4779  17519
+3  Analysis       Q2    42        test   1.117340  82332        37000          677             44655       0.596750     0.673564  0.040757  0.801317   0.788443           0.950957  35492  1508  14850  30482
+All requested experiments completed
+  excluded_family  test_attacks  Q1_unseen_recall_pct  Q2_unseen_recall_pct  change_Q2_minus_Q1_pp  Q1_seen_recall_pct  Q2_seen_recall_pct  Q1_FPR_pct  Q2_FPR_pct  paired_ci95_low_pp  paired_ci95_high_pp
+0        Analysis           677                 73.12                 59.68                 -13.44               79.02               67.36        3.82        4.08               -17.0               -10.01
+Results: strengthen_20261120/svm/Analysis
+ZIP: strengthen_20261120/svm/Analysis_bundle.zip

@@ -1,0 +1,2 @@
+excluded_family,test_attacks,Q1_unseen_recall_pct,Q2_unseen_recall_pct,change_Q2_minus_Q1_pp,Q1_seen_recall_pct,Q2_seen_recall_pct,Q1_FPR_pct,Q2_FPR_pct,paired_ci95_low_pp,paired_ci95_high_pp
+DoS,4089,83.19882611885546,83.24773783321106,0.04891171435559283,76.68695293746818,66.14455786436486,3.532432432432432,4.316216216216216,-1.3210740094301736,1.2851423415467993

@@ -1,0 +1,210 @@
+{
+  "arguments": {
+    "data": "/var/folders/28/__3_5r5n41s_g72gd91xnmc80000gn/T/svm_data_1er1zf03/data",
+    "family": [
+      "DoS"
+    ],
+    "families": [
+      "DoS"
+    ],
+    "target_fpr": 0.01,
+    "evaluate": true,
+    "run_mode": "all_families_paired",
+    "questions": [
+      "Q1",
+      "Q2"
+    ]
+  },
+  "seeds": [
+    42
+  ],
+  "selections": [
+    {
+      "family": "DoS",
+      "C": 1.0,
+      "gamma": "scale",
+      "selection_seed": 42,
+      "validation_candidates": [
+        {
+          "parameters": {
+            "C": 1.0,
+            "gamma": "scale"
+          },
+          "seen_recall": 0.7834294445265908,
+          "threshold": 1.149332498734777
+        },
+        {
+          "parameters": {
+            "C": 10.0,
+            "gamma": "scale"
+          },
+          "seen_recall": 0.7706639065503474,
+          "threshold": 1.3132817935932168
+        }
+      ]
+    }
+  ],
+  "paired_intervals": [
+    {
+      "family": "DoS",
+      "metric": "unseen_recall_Q2_minus_Q1",
+      "difference": 0.0004891171435558817,
+      "ci95_low": -0.013210740094301737,
+      "ci95_high": 0.012851423415467994,
+      "groups": 1718,
+      "bootstrap_repeats": 1000,
+      "limitation": "Exact-vector groups only; related sessions may remain dependent."
+    }
+  ],
+  "model": {
+    "class": "SVC",
+    "kernel": "rbf",
+    "candidates": [
+      {
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      {
+        "C": 10.0,
+        "gamma": "scale"
+      }
+    ],
+    "class_weight": "balanced",
+    "probability": false,
+    "cache_size": 512,
+    "score": "decision_function"
+  },
+  "selection_policy": "Q1 / first seed; maximize validation seen recall at calibrated FPR; first candidate wins ties; reuse for Q2",
+  "weighting_difference": "SVM balanced uses full training class counts; RF balanced_subsample uses each bootstrap sample",
+  "preprocessing": "Team categorical OneHotEncoder + training-fitted numeric StandardScaler",
+  "scaling_scope": "Numeric predictors only; one-hot indicators remain 0/1",
+  "revision": "SVM_Mac_Final_RF_Aligned_v2",
+  "python": "3.12.14",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "scikit_learn": "1.7.2",
+  "timings": [
+    {
+      "phase": "selection",
+      "family": "DoS",
+      "question": "Q1",
+      "seed": 42,
+      "candidate": 1,
+      "C": 1.0,
+      "gamma": "scale",
+      "train_rows": 122169,
+      "validation_rows": 31030,
+      "test_rows": 0,
+      "fit_seconds": 1059.558443707996,
+      "validation_predict_seconds": 91.54526616699877,
+      "test_predict_seconds": null,
+      "run_seconds": 1151.1535712089972
+    },
+    {
+      "phase": "selection",
+      "family": "DoS",
+      "question": "Q1",
+      "seed": 42,
+      "candidate": 2,
+      "C": 10.0,
+      "gamma": "scale",
+      "train_rows": 122169,
+      "validation_rows": 31030,
+      "test_rows": 0,
+      "fit_seconds": 816.1927720419917,
+      "validation_predict_seconds": 69.62305545801064,
+      "test_predict_seconds": null,
+      "run_seconds": 885.8321748330054
+    },
+    {
+      "phase": "evaluation",
+      "family": "DoS",
+      "question": "Q1",
+      "seed": 42,
+      "candidate": null,
+      "C": 1.0,
+      "gamma": "scale",
+      "train_rows": 122169,
+      "validation_rows": 31030,
+      "test_rows": 82332,
+      "fit_seconds": 722.0816821670014,
+      "validation_predict_seconds": 79.53522112499923,
+      "test_predict_seconds": 225.3422242079978,
+      "run_seconds": 1027.0208530829987
+    },
+    {
+      "phase": "evaluation",
+      "family": "DoS",
+      "question": "Q2",
+      "seed": 42,
+      "candidate": null,
+      "C": 1.0,
+      "gamma": "scale",
+      "train_rows": 122169,
+      "validation_rows": 31030,
+      "test_rows": 82332,
+      "fit_seconds": 677.9495771669899,
+      "validation_predict_seconds": 43.748913167000865,
+      "test_predict_seconds": 108.71226454198768,
+      "run_seconds": 830.4494545829948
+    }
+  ],
+  "data_manifest_sha256": "04ee5e4362a3debdbe7daeecd86cfe80740fc6913b16e96e770ff5de1afd08f9",
+  "reference_rf_script_sha256": "a6ca9fd289e95ea91b337a83ae268c7b85f1fd4f3b2e74a1bcf239a1918cbdbd",
+  "note": "1% is a planning target on validation normals, not a guaranteed test FPR. Two predeclared candidates selected using validation only. Decision scores are not probabilities. Seed changes do not randomize this deterministic SVC. All requested families use Q1/Q2. One seed by default because SVC is deterministic. ",
+  "mac_identity": {
+    "script_sha256": "e06b69532374284ec79c9ae5b0274cbfd968630e4ca526fe83c1582efe032225",
+    "data_zip_sha256": "7218d5dbb80f987cf5e0c373ce0b6c6e27f977af21919a7f302cc0734767c596",
+    "manifest_sha256": "04ee5e4362a3debdbe7daeecd86cfe80740fc6913b16e96e770ff5de1afd08f9",
+    "families": [
+      "DoS"
+    ],
+    "questions": [
+      "Q1",
+      "Q2"
+    ],
+    "seeds": [
+      42
+    ],
+    "target_fpr": 0.01,
+    "evaluate": true,
+    "candidates": [
+      {
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      {
+        "C": 10.0,
+        "gamma": "scale"
+      }
+    ],
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.7.2",
+    "scipy": "1.18.1"
+  },
+  "timing_definitions": {
+    "fit_seconds": "Training-fitted preprocessing and estimator fit; same scope as RF.",
+    "validation_predict_seconds": "Input column selection, preprocessing and batch decision_function only; same scope as RF prediction.",
+    "test_predict_seconds": "Input column selection, preprocessing and batch decision_function only; same scope as RF prediction.",
+    "run_seconds": "Construction, fit, calibration and metrics; excludes extra diagnostics and checkpoint writes.",
+    "resume": "Stored durations refer to original completed work, not checkpoint loading."
+  },
+  "status": "completed",
+  "completed_models": [
+    {
+      "family": "DoS",
+      "question": "Q1",
+      "seed": 42
+    },
+    {
+      "family": "DoS",
+      "question": "Q2",
+      "seed": 42
+    }
+  ],
+  "completed_families": [
+    "DoS"
+  ]
+}

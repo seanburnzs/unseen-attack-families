@@ -1,0 +1,119 @@
+{
+  "features": [
+    "dur",
+    "proto",
+    "service",
+    "state",
+    "spkts",
+    "dpkts",
+    "sbytes",
+    "dbytes",
+    "rate",
+    "sttl",
+    "dttl",
+    "sload",
+    "dload",
+    "sloss",
+    "dloss",
+    "sinpkt",
+    "dinpkt",
+    "sjit",
+    "djit",
+    "swin",
+    "stcpb",
+    "dtcpb",
+    "dwin",
+    "tcprtt",
+    "synack",
+    "ackdat",
+    "smean",
+    "dmean",
+    "trans_depth",
+    "response_body_len",
+    "ct_srv_src",
+    "ct_state_ttl",
+    "ct_dst_ltm",
+    "ct_src_dport_ltm",
+    "ct_dst_sport_ltm",
+    "ct_dst_src_ltm",
+    "is_ftp_login",
+    "ct_ftp_cmd",
+    "ct_flw_http_mthd",
+    "ct_src_ltm",
+    "ct_srv_dst",
+    "is_sm_ips_ports"
+  ],
+  "families": [
+    "Analysis",
+    "Backdoor",
+    "DoS",
+    "Exploits",
+    "Fuzzers",
+    "Generic",
+    "Reconnaissance",
+    "Shellcode",
+    "Worms"
+  ],
+  "files": {
+    "train.csv": {
+      "rows": 131651,
+      "sha256": "c5f6a8f9b9181b2eeda1af0b9a371856018fe2e732ace5b723af85630bc3d539"
+    },
+    "train_metadata.csv": {
+      "rows": 131651,
+      "sha256": "742a89a04fd81df450ace3ab49799e97bada61872e7f2f9cb7725f862c4a8bc2"
+    },
+    "validation.csv": {
+      "rows": 33408,
+      "sha256": "8b2822beae110141fb1471c32529360fb6722193515f1552ec15b91882e0eda4"
+    },
+    "validation_metadata.csv": {
+      "rows": 33408,
+      "sha256": "08fc0457b4ef7af170ef36c16fdb052c4c461e193bf346e4312de43227d9ccd5"
+    },
+    "test.csv": {
+      "rows": 82332,
+      "sha256": "70d6331b7982bb7337406fcae3055f9b2616e73aaf88aa9c5db372d47ee84183"
+    },
+    "test_metadata.csv": {
+      "rows": 82332,
+      "sha256": "776027fb859a4ac302b124f9a3a2ef5e33bdeed674769438bcda6bb4defa7467"
+    },
+    "split_counts.csv": {
+      "sha256": "a8b36e6ddb4baf1ba6c9fe5b5a3ba3350168d28572df9066d205696c6579305e"
+    }
+  },
+  "source_url": "https://research.unsw.edu.au/projects/unsw-nb15-dataset",
+  "sources": {
+    "train": {
+      "filename": "UNSW_NB15_training-set.csv",
+      "sha256": "bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa"
+    },
+    "test": {
+      "filename": "UNSW_NB15_testing-set.csv",
+      "sha256": "734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559"
+    },
+    "dictionary": {
+      "filename": "NUSW-NB15_features.csv",
+      "sha256": "c55f19cceebb6360dc50f44f8a5f246ccefbcf8a6c604ac1ad46e643869cafce"
+    }
+  },
+  "input_train_rows": 175341,
+  "input_test_rows": 82332,
+  "excluded_training_overlap": 10282,
+  "base_train_rows": 131651,
+  "base_validation_rows": 33408,
+  "test_rows": 82332,
+  "split_seed": 42,
+  "validation_group_probability": 0.2,
+  "split_rule": "Factorize reduced typed feature vectors in source order; sorted retained group IDs; numpy default_rng(42), random < 0.2 assigns validation.",
+  "group_definition": "Numeric equality on the 40 shared Q1/Q2 predictors; labels and IDs excluded. Groups spanning original train/test are removed from training only.",
+  "within_partition_duplicates": "Retained; 131 retained groups have conflicting binary labels. No relabelling.",
+  "service_minus": "Preserved as a category, not imputed or dropped.",
+  "preprocessing": "None fitted in CSV preparation; fit categorical encoding only within each training scenario.",
+  "verification": "All nine compact-base training and validation views reproduce existing Q1 scenario CSVs exactly. Q1 full-feature test reconstructed from hash-verified source; Q2 drops two features at runtime.",
+  "versions": {
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  }
+}

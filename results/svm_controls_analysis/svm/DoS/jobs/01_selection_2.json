@@ -1,0 +1,33 @@
+{
+  "key": [
+    "DoS",
+    2,
+    42,
+    {
+      "C": 10.0,
+      "gamma": "scale"
+    }
+  ],
+  "parameters": {
+    "C": 10.0,
+    "gamma": "scale"
+  },
+  "seen_recall": 0.7706639065503474,
+  "threshold": 1.3132817935932168,
+  "timing": {
+    "phase": "selection",
+    "family": "DoS",
+    "question": "Q1",
+    "seed": 42,
+    "candidate": 2,
+    "C": 10.0,
+    "gamma": "scale",
+    "train_rows": 122169,
+    "validation_rows": 31030,
+    "test_rows": 0,
+    "fit_seconds": 816.1927720419917,
+    "validation_predict_seconds": 69.62305545801064,
+    "test_predict_seconds": null,
+    "run_seconds": 885.8321748330054
+  }
+}

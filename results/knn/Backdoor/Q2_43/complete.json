@@ -1,0 +1,57 @@
+{
+  "metrics": [
+    {
+      "family": "Backdoor",
+      "question": "Q2",
+      "seed": 43,
+      "split": "validation",
+      "threshold": 0.9246896813279851,
+      "rows": 33115,
+      "normal_rows": 10741,
+      "unseen_rows": 0,
+      "seen_attack_rows": 22374,
+      "unseen_recall": null,
+      "seen_recall": 0.7887279878430321,
+      "fpr": 0.009961828507587749,
+      "accuracy": 0.8540238562584931,
+      "binary_f1": 0.8795354864433812,
+      "average_precision": 0.9886805754973476,
+      "tn": 10634,
+      "fp": 107,
+      "fn": 4727,
+      "tp": 17647
+    },
+    {
+      "family": "Backdoor",
+      "question": "Q2",
+      "seed": 43,
+      "split": "test",
+      "threshold": 0.9246896813279851,
+      "rows": 82332,
+      "normal_rows": 37000,
+      "unseen_rows": 583,
+      "seen_attack_rows": 44749,
+      "unseen_recall": 0.9262435677530018,
+      "seen_recall": 0.8045766385841024,
+      "fpr": 0.04,
+      "accuracy": 0.8752854297235583,
+      "binary_f1": 0.8768175056384664,
+      "average_precision": 0.945520451148891,
+      "tn": 35520,
+      "fp": 1480,
+      "fn": 8788,
+      "tp": 36544
+    }
+  ],
+  "timing": {
+    "family": "Backdoor",
+    "question": "Q2",
+    "seed": 43,
+    "weights": "distance",
+    "n_neighbors": 11,
+    "fit_seconds": 0.10871683299774304,
+    "validation_predict_seconds": 6.86376650002785,
+    "test_predict_seconds": 17.013323958031833,
+    "total_seconds": 24.08257758297259
+  }
+}

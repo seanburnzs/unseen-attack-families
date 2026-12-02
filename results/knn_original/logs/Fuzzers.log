@@ -1,0 +1,17 @@
+(array([0.        , 0.09090909, 0.18181818, 0.27272727, 0.36363636,
+       0.45454545, 0.54545455, 0.63636364, 0.72727273, 0.81818182,
+       0.90909091, 1.        ]), array([9244,  289,  227,  184,  159,  171,  128,  112,   88,   65,   38,
+         36]))
+1.0
+  selection candidate 1: weights=uniform, threshold=0.818182, predicted positives=17,831, normal max=1, attack max=1, seen recall=0.9227771137556514
+(array([0.        , 0.04618518, 0.04893728, ..., 0.93643071, 0.96650422,
+       1.        ], shape=(1373,)), array([9244,    1,    1, ...,    1,    1,   36], shape=(1373,)))
+1.0
+  selection candidate 2: weights=distance, threshold=0.819625, predicted positives=18,065, normal max=1, attack max=1, seen recall=0.9332224705087564
+  Q1 seed 42: test FPR=0.0415, seen recall=0.9391, unseen recall=0.2596502804354998; threshold=0.819625, predicted positives=39,988; elapsed=608.98s
+  Q1 seed 43: test FPR=0.0415, seen recall=0.9391, unseen recall=0.2596502804354998; threshold=0.819625, predicted positives=39,988; elapsed=505.68s
+  Q1 seed 44: test FPR=0.0415, seen recall=0.9391, unseen recall=0.2596502804354998; threshold=0.819625, predicted positives=39,988; elapsed=563.21s
+  Q2 seed 42: test FPR=0.0372, seen recall=0.9118, unseen recall=0.23820521280105575; threshold=0.867904, predicted positives=38,626; elapsed=597.82s
+  Q2 seed 43: test FPR=0.0372, seen recall=0.9118, unseen recall=0.23820521280105575; threshold=0.867904, predicted positives=38,626; elapsed=581.37s
+  Q2 seed 44: test FPR=0.0372, seen recall=0.9118, unseen recall=0.23820521280105575; threshold=0.867904, predicted positives=38,626; elapsed=810.46s
+Results saved to knn_original_20261201/Fuzzers

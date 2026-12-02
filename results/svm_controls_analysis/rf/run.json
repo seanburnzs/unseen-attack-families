@@ -1,0 +1,30 @@
+{
+  "args": {
+    "data": "data",
+    "output": "strengthen_20261120/rf",
+    "families": "all,NONE",
+    "seeds": "42,43,44",
+    "trees": "200",
+    "jobs": "2"
+  },
+  "families": [
+    "Analysis",
+    "Backdoor",
+    "DoS",
+    "Exploits",
+    "Fuzzers",
+    "Generic",
+    "Reconnaissance",
+    "Shellcode",
+    "Worms",
+    "NONE"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "script_sha256": "7e2a6e348d196449f9dd7ab5e6cd53f4f0ae31d1672d3c7b5f828b16bbb80621",
+  "helper_sha256": "a6ca9fd289e95ea91b337a83ae268c7b85f1fd4f3b2e74a1bcf239a1918cbdbd",
+  "manifest_sha256": "04ee5e4362a3debdbe7daeecd86cfe80740fc6913b16e96e770ff5de1afd08f9"
+}

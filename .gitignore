@@ -1,0 +1,31 @@
+# Environment and caches
+.venv*/
+__pycache__/
+*.pyc
+.DS_Store
+
+# UNSW-NB15 data is not redistributed (academic-use terms); rebuild with prepare_data.py
+data/*.csv
+!data/split_counts.csv
+*.zip
+**/test_metadata.csv
+
+# KNN pipelines store the full training data (too large, and dataset content);
+# rerun the KNN experiment to recreate them. CNN checkpoints are kept.
+results/knn/**/*.joblib
+results/svm_controls_analysis/knn_control/**/*.joblib
+*.lock
+
+# Course material and pilot / superseded runs
+*.pdf
+cnn_pilot/
+cnn_results_20261103/
+cnn_results_20261103.log
+knn_validation_pilot_20261110/
+knn_validation_pilot_20261110.log
+timed_results/
+
+
+# Report-drafting helpers (not needed to reproduce results)
+build_cnn_findings.py
+build_cnn_report_plan.py

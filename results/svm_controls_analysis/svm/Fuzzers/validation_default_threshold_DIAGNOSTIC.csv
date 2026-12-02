@@ -1,0 +1,3 @@
+family,question,seed,split,policy,threshold,rows,normal_rows,unseen_rows,seen_attack_rows,unseen_recall,seen_recall,fpr,accuracy,binary_f1,average_precision,tn,fp,fn,tp
+Fuzzers,Q1,42,validation,DIAGNOSTIC_ONLY_default_score_0,0.0,29984,10741,0,19243,,0.9817076339448111,0.02690624709058747,0.978621931696905,0.9833172839184863,0.9980181537308218,10452,289,352,18891
+Fuzzers,Q2,42,validation,DIAGNOSTIC_ONLY_default_score_0,0.0,29984,10741,0,19243,,0.9820714025879541,0.029326878316730285,0.9779882604055496,0.982837528604119,0.9978924884439222,10426,315,345,18898

@@ -1,0 +1,81 @@
+Analysis: train=130198, validation=33039
+selection {'weights': 'uniform', 'seen_recall': 0.7976051663826352, 'threshold': 0.9090909090909091, 'seconds': 7.03628475003643}
+selection {'weights': 'distance', 'seen_recall': 0.8060364158220468, 'threshold': 0.9229791496706328, 'seconds': 6.814954000001308}
+COMPLETE Analysis Q1 seed 42: 25.4s
+COMPLETE Analysis Q1 seed 43: 24.4s
+COMPLETE Analysis Q1 seed 44: 24.1s
+COMPLETE Analysis Q2 seed 42: 25.0s
+COMPLETE Analysis Q2 seed 43: 24.4s
+COMPLETE Analysis Q2 seed 44: 24.4s
+Backdoor: train=130483, validation=33115
+selection {'weights': 'uniform', 'seen_recall': 0.7948958612675426, 'threshold': 0.9090909090909091, 'seconds': 7.138721249997616}
+selection {'weights': 'distance', 'seen_recall': 0.8035219451148655, 'threshold': 0.9231940589472869, 'seconds': 7.171363791974727}
+COMPLETE Backdoor Q1 seed 42: 24.5s
+COMPLETE Backdoor Q1 seed 43: 23.8s
+COMPLETE Backdoor Q1 seed 44: 24.3s
+COMPLETE Backdoor Q2 seed 42: 24.4s
+COMPLETE Backdoor Q2 seed 43: 24.1s
+COMPLETE Backdoor Q2 seed 44: 24.2s
+DoS: train=122169, validation=31030
+selection {'weights': 'uniform', 'seen_recall': 0.7796835723791217, 'threshold': 0.9090909090909091, 'seconds': 6.308422875008546}
+selection {'weights': 'distance', 'seen_recall': 0.7894425550791069, 'threshold': 0.9228345986865758, 'seconds': 6.321298874972854}
+COMPLETE DoS Q1 seed 42: 23.1s
+COMPLETE DoS Q1 seed 43: 22.2s
+COMPLETE DoS Q1 seed 44: 21.1s
+COMPLETE DoS Q2 seed 42: 21.4s
+COMPLETE DoS Q2 seed 43: 20.5s
+COMPLETE DoS Q2 seed 44: 20.3s
+Exploits: train=105698, validation=26744
+selection {'weights': 'uniform', 'seen_recall': 0.752233956133225, 'threshold': 0.9090909090909091, 'seconds': 4.365328417043202}
+selection {'weights': 'distance', 'seen_recall': 0.7712303943010685, 'threshold': 0.9165314862801613, 'seconds': 4.335609041969292}
+COMPLETE Exploits Q1 seed 42: 17.7s
+COMPLETE Exploits Q1 seed 43: 17.7s
+COMPLETE Exploits Q1 seed 44: 18.7s
+COMPLETE Exploits Q2 seed 42: 18.1s
+COMPLETE Exploits Q2 seed 43: 17.4s
+COMPLETE Exploits Q2 seed 44: 17.7s
+Fuzzers: train=117582, validation=29984
+selection {'weights': 'uniform', 'seen_recall': 0.9227771137556514, 'threshold': 0.8181818181818182, 'seconds': 5.328209833998699}
+selection {'weights': 'distance', 'seen_recall': 0.9332224705087564, 'threshold': 0.8196251377685042, 'seconds': 5.559612291981466}
+COMPLETE Fuzzers Q1 seed 42: 20.5s
+COMPLETE Fuzzers Q1 seed 43: 20.0s
+COMPLETE Fuzzers Q1 seed 44: 20.0s
+COMPLETE Fuzzers Q2 seed 42: 20.8s
+COMPLETE Fuzzers Q2 seed 43: 21.3s
+COMPLETE Fuzzers Q2 seed 44: 21.1s
+Generic: train=103101, validation=25732
+selection {'weights': 'uniform', 'seen_recall': 0.7030218130878527, 'threshold': 0.9090909090909091, 'seconds': 4.28687616699608}
+selection {'weights': 'distance', 'seen_recall': 0.7141618304315923, 'threshold': 0.9249682062612214, 'seconds': 4.154605000047013}
+COMPLETE Generic Q1 seed 42: 17.6s
+COMPLETE Generic Q1 seed 43: 17.4s
+COMPLETE Generic Q1 seed 44: 17.3s
+COMPLETE Generic Q2 seed 42: 17.4s
+COMPLETE Generic Q2 seed 43: 17.1s
+COMPLETE Generic Q2 seed 44: 16.5s
+Reconnaissance: train=125193, validation=31786
+selection {'weights': 'uniform', 'seen_recall': 0.7983368971252078, 'threshold': 0.9090909090909091, 'seconds': 5.8432443329948}
+selection {'weights': 'distance', 'seen_recall': 0.8097885483487764, 'threshold': 0.9197888388335225, 'seconds': 6.400083000015002}
+COMPLETE Reconnaissance Q1 seed 42: 23.7s
+COMPLETE Reconnaissance Q1 seed 43: 23.2s
+COMPLETE Reconnaissance Q1 seed 44: 24.0s
+COMPLETE Reconnaissance Q2 seed 42: 24.2s
+COMPLETE Reconnaissance Q2 seed 43: 24.0s
+COMPLETE Reconnaissance Q2 seed 44: 22.2s
+Shellcode: train=130754, validation=33195
+selection {'weights': 'uniform', 'seen_recall': 0.7967400017814198, 'threshold': 0.9090909090909091, 'seconds': 7.259345083963126}
+selection {'weights': 'distance', 'seen_recall': 0.8052017457913957, 'threshold': 0.9228622052232959, 'seconds': 7.3451833330327645}
+COMPLETE Shellcode Q1 seed 42: 23.9s
+COMPLETE Shellcode Q1 seed 43: 24.6s
+COMPLETE Shellcode Q1 seed 44: 24.2s
+COMPLETE Shellcode Q2 seed 42: 23.8s
+COMPLETE Shellcode Q2 seed 43: 22.9s
+COMPLETE Shellcode Q2 seed 44: 22.9s
+Worms: train=131550, validation=33380
+selection {'weights': 'uniform', 'seen_recall': 0.7958832103891514, 'threshold': 0.9090909090909091, 'seconds': 6.923543749959208}
+selection {'weights': 'distance', 'seen_recall': 0.80431997879765, 'threshold': 0.9232515554209838, 'seconds': 6.965940249967389}
+COMPLETE Worms Q1 seed 42: 24.2s
+COMPLETE Worms Q1 seed 43: 23.9s
+COMPLETE Worms Q1 seed 44: 23.0s
+COMPLETE Worms Q2 seed 42: 25.7s
+COMPLETE Worms Q2 seed 43: 25.8s
+COMPLETE Worms Q2 seed 44: 25.5s

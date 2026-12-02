@@ -1,0 +1,3 @@
+family,question,seed,split,policy,threshold,rows,normal_rows,unseen_rows,seen_attack_rows,unseen_recall,seen_recall,fpr,accuracy,binary_f1,average_precision,tn,fp,fn,tp
+Worms,Q1,42,validation,DIAGNOSTIC_ONLY_default_score_0,0.0,33380,10741,0,22639,,0.9484959583020451,0.09030816497532818,0.9360095865787897,0.9526196708220576,0.9924666724059482,9771,970,1166,21473
+Worms,Q2,42,validation,DIAGNOSTIC_ONLY_default_score_0,0.0,33380,10741,0,22639,,0.9483634436150007,0.09784936225677311,0.9334931096464949,0.9508414526129318,0.9917101445945763,9690,1051,1169,21470

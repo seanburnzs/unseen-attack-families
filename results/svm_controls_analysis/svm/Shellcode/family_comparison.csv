@@ -1,0 +1,2 @@
+excluded_family,test_attacks,Q1_unseen_recall_pct,Q2_unseen_recall_pct,change_Q2_minus_Q1_pp,Q1_seen_recall_pct,Q2_seen_recall_pct,Q1_FPR_pct,Q2_FPR_pct,paired_ci95_low_pp,paired_ci95_high_pp
+Shellcode,378,64.55026455026454,61.904761904761905,-2.64550264550264,78.75606175201317,66.72376206789163,3.794594594594595,4.148648648648648,-5.026455026455026,-0.5291005291005291

@@ -1,0 +1,33 @@
+{
+  "key": [
+    "Fuzzers",
+    1,
+    42,
+    {
+      "C": 1.0,
+      "gamma": "scale"
+    }
+  ],
+  "parameters": {
+    "C": 1.0,
+    "gamma": "scale"
+  },
+  "seen_recall": 0.9465779764070051,
+  "threshold": 0.6765060034471286,
+  "timing": {
+    "phase": "selection",
+    "family": "Fuzzers",
+    "question": "Q1",
+    "seed": 42,
+    "candidate": 1,
+    "C": 1.0,
+    "gamma": "scale",
+    "train_rows": 117582,
+    "validation_rows": 29984,
+    "test_rows": 0,
+    "fit_seconds": 602.5542465839972,
+    "validation_predict_seconds": 70.58225454100466,
+    "test_predict_seconds": null,
+    "run_seconds": 673.2484736250044
+  }
+}

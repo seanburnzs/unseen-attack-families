@@ -1,0 +1,39 @@
+Python 3.12.14 | pandas 2.2.3 | numpy 2.3.5 | sklearn 1.7.2
+                train  validation   test
+attack_cat                              
+Normal          43520       10741  37000
+Generic         28550        7676  18871
+Exploits        25953        6664  11132
+Fuzzers         14069        3424   6062
+DoS              9482        2378   4089
+Reconnaissance   6458        1622   3496
+Analysis         1453         369    677
+Backdoor         1168         293    583
+Shellcode         897         213    378
+Worms             101          28     44
+Excluded attack families: ['Worms']
+Planned fits including selection: 4
+Evaluation mode: full test
+Shared full test rows: 82332
+[1/1] Exclude Worms: train=131,550, validation=33,380
+  Select candidate 1: {'C': 1.0, 'gamma': 'scale'}
+  Select candidate 2: {'C': 10.0, 'gamma': 'scale'}
+  Selected: {'C': 1.0, 'gamma': 'scale'}
+  Start fit: Worms, Q1, seed=42
+  Fit complete: 789.9s. Validation scoring...
+  Test scoring...
+  Worms Q1: unseen=81.82%, seen=78.43%, FPR=3.73%
+  Start fit: Worms, Q2, seed=42
+  Fit complete: 526.4s. Validation scoring...
+  Test scoring...
+  Worms Q2: unseen=65.91%, seen=66.32%, FPR=4.14%
+  family question  seed       split  threshold   rows  normal_rows  unseen_rows  seen_attack_rows  unseen_recall  seen_recall       fpr  accuracy  binary_f1  average_precision     tn    fp     fn     tp
+0  Worms       Q1    42  validation   1.112846  33380        10741            0             22639            NaN     0.801007  0.009869  0.861863   0.887204           0.992467  10635   106   4505  18134
+1  Worms       Q1    42        test   1.112846  82332        37000           44             45288       0.818182     0.784292  0.037297  0.864488   0.864381           0.967657  35620  1380   9777  35555
+2  Worms       Q2    42  validation   1.126977  33380        10741            0             22639            NaN     0.783162  0.009962  0.849730   0.876075           0.991710  10634   107   4909  17730
+3  Worms       Q2    42        test   1.126977  82332        37000           44             45288       0.659091     0.663222  0.041432  0.795948   0.781620           0.948487  35467  1533  15267  30065
+All requested experiments completed
+  excluded_family  test_attacks  Q1_unseen_recall_pct  Q2_unseen_recall_pct  change_Q2_minus_Q1_pp  Q1_seen_recall_pct  Q2_seen_recall_pct  Q1_FPR_pct  Q2_FPR_pct  paired_ci95_low_pp  paired_ci95_high_pp
+0           Worms            44                 81.82                 65.91                 -15.91               78.43               66.32        3.73        4.14              -27.27                -6.82
+Results: strengthen_20261120/svm/Worms
+ZIP: strengthen_20261120/svm/Worms_bundle.zip

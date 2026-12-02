@@ -1,0 +1,57 @@
+{
+  "metrics": [
+    {
+      "family": "DoS",
+      "question": "Q1",
+      "seed": 43,
+      "split": "validation",
+      "threshold": 0.9228345986865758,
+      "rows": 31030,
+      "normal_rows": 10741,
+      "unseen_rows": 0,
+      "seen_attack_rows": 20289,
+      "unseen_recall": null,
+      "seen_recall": 0.7894425550791069,
+      "fpr": 0.009961828507587749,
+      "accuracy": 0.8588785046728972,
+      "binary_f1": 0.879740751929256,
+      "average_precision": 0.9876973537057581,
+      "tn": 10634,
+      "fp": 107,
+      "fn": 4272,
+      "tp": 16017
+    },
+    {
+      "family": "DoS",
+      "question": "Q1",
+      "seed": 43,
+      "split": "test",
+      "threshold": 0.9228345986865758,
+      "rows": 82332,
+      "normal_rows": 37000,
+      "unseen_rows": 4089,
+      "seen_attack_rows": 41243,
+      "unseen_recall": 0.8911714355588163,
+      "seen_recall": 0.821472734767112,
+      "fpr": 0.035594594594594596,
+      "accuracy": 0.8891682456396055,
+      "binary_f1": 0.8915923158257398,
+      "average_precision": 0.9538063806227863,
+      "tn": 35683,
+      "fp": 1317,
+      "fn": 7808,
+      "tp": 37524
+    }
+  ],
+  "timing": {
+    "family": "DoS",
+    "question": "Q1",
+    "seed": 43,
+    "weights": "distance",
+    "n_neighbors": 11,
+    "fit_seconds": 0.10028237500227988,
+    "validation_predict_seconds": 6.079343541990966,
+    "test_predict_seconds": 15.928321208048146,
+    "total_seconds": 22.203254083986394
+  }
+}

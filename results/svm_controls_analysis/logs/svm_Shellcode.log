@@ -1,0 +1,39 @@
+Python 3.12.14 | pandas 2.2.3 | numpy 2.3.5 | sklearn 1.7.2
+                train  validation   test
+attack_cat                              
+Normal          43520       10741  37000
+Generic         28550        7676  18871
+Exploits        25953        6664  11132
+Fuzzers         14069        3424   6062
+DoS              9482        2378   4089
+Reconnaissance   6458        1622   3496
+Analysis         1453         369    677
+Backdoor         1168         293    583
+Shellcode         897         213    378
+Worms             101          28     44
+Excluded attack families: ['Shellcode']
+Planned fits including selection: 4
+Evaluation mode: full test
+Shared full test rows: 82332
+[1/1] Exclude Shellcode: train=130,754, validation=33,195
+  Select candidate 1: {'C': 1.0, 'gamma': 'scale'}
+  Select candidate 2: {'C': 10.0, 'gamma': 'scale'}
+  Selected: {'C': 1.0, 'gamma': 'scale'}
+  Start fit: Shellcode, Q1, seed=42
+  Fit complete: 788.5s. Validation scoring...
+  Test scoring...
+  Shellcode Q1: unseen=64.55%, seen=78.76%, FPR=3.79%
+  Start fit: Shellcode, Q2, seed=42
+  Fit complete: 550.0s. Validation scoring...
+  Test scoring...
+  Shellcode Q2: unseen=61.90%, seen=66.72%, FPR=4.15%
+      family question  seed       split  threshold   rows  normal_rows  unseen_rows  seen_attack_rows  unseen_recall  seen_recall       fpr  accuracy  binary_f1  average_precision     tn    fp     fn     tp
+0  Shellcode       Q1    42  validation   1.096920  33195        10741            0             22454            NaN     0.803242  0.009962  0.863684   0.888539           0.992406  10634   107   4418  18036
+1  Shellcode       Q1    42        test   1.096920  82332        37000          378             44954       0.645503     0.787561  0.037946  0.865326   0.865411           0.967206  35596  1404   9684  35648
+2  Shellcode       Q2    42  validation   1.119648  33195        10741            0             22454            NaN     0.785517  0.009962  0.851695   0.877534           0.991631  10634   107   4816  17638
+3  Shellcode       Q2    42        test   1.119648  82332        37000          378             44954       0.619048     0.667238  0.041486  0.797916   0.784191           0.948464  35465  1535  15103  30229
+All requested experiments completed
+  excluded_family  test_attacks  Q1_unseen_recall_pct  Q2_unseen_recall_pct  change_Q2_minus_Q1_pp  Q1_seen_recall_pct  Q2_seen_recall_pct  Q1_FPR_pct  Q2_FPR_pct  paired_ci95_low_pp  paired_ci95_high_pp
+0       Shellcode           378                 64.55                  61.9                  -2.65               78.76               66.72        3.79        4.15               -5.03                -0.53
+Results: strengthen_20261120/svm/Shellcode
+ZIP: strengthen_20261120/svm/Shellcode_bundle.zip

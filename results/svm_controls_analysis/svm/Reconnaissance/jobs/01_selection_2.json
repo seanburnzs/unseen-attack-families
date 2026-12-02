@@ -1,0 +1,33 @@
+{
+  "key": [
+    "Reconnaissance",
+    2,
+    42,
+    {
+      "C": 10.0,
+      "gamma": "scale"
+    }
+  ],
+  "parameters": {
+    "C": 10.0,
+    "gamma": "scale"
+  },
+  "seen_recall": 0.8292706105963412,
+  "threshold": 1.1268619284431,
+  "timing": {
+    "phase": "selection",
+    "family": "Reconnaissance",
+    "question": "Q1",
+    "seed": 42,
+    "candidate": 2,
+    "C": 10.0,
+    "gamma": "scale",
+    "train_rows": 125193,
+    "validation_rows": 31786,
+    "test_rows": 0,
+    "fit_seconds": 878.4913409170113,
+    "validation_predict_seconds": 68.4166200000036,
+    "test_predict_seconds": null,
+    "run_seconds": 946.9250951249996
+  }
+}

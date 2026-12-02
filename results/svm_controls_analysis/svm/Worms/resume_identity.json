@@ -1,0 +1,32 @@
+{
+  "script_sha256": "e06b69532374284ec79c9ae5b0274cbfd968630e4ca526fe83c1582efe032225",
+  "data_zip_sha256": "7218d5dbb80f987cf5e0c373ce0b6c6e27f977af21919a7f302cc0734767c596",
+  "manifest_sha256": "04ee5e4362a3debdbe7daeecd86cfe80740fc6913b16e96e770ff5de1afd08f9",
+  "families": [
+    "Worms"
+  ],
+  "questions": [
+    "Q1",
+    "Q2"
+  ],
+  "seeds": [
+    42
+  ],
+  "target_fpr": 0.01,
+  "evaluate": true,
+  "candidates": [
+    {
+      "C": 1.0,
+      "gamma": "scale"
+    },
+    {
+      "C": 10.0,
+      "gamma": "scale"
+    }
+  ],
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.7.2",
+  "scipy": "1.18.1"
+}

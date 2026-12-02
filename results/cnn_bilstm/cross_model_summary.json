@@ -1,0 +1,62 @@
+{
+  "CNN-BiLSTM": {
+    "families": 9,
+    "unseen_increases": 4,
+    "unseen_decreases": 2,
+    "fpr_increases": 8,
+    "seen_increases": 6,
+    "Q1_unseen_range_percent": [
+      21.075837742504408,
+      99.8522895125554
+    ],
+    "test_FPR_range_percent": [
+      1.5072072072072036,
+      2.3252252252252235
+    ]
+  },
+  "KNN": {
+    "families": 9,
+    "unseen_increases": 0,
+    "unseen_decreases": 9,
+    "fpr_increases": 8,
+    "seen_increases": 0,
+    "Q1_unseen_range_percent": [
+      22.346457527423027,
+      97.63663220088627
+    ],
+    "test_FPR_range_percent": [
+      3.47297297297297,
+      4.72702702702702
+    ]
+  },
+  "RF": {
+    "families": 9,
+    "unseen_increases": 4,
+    "unseen_decreases": 4,
+    "fpr_increases": 8,
+    "seen_increases": 2,
+    "Q1_unseen_range_percent": [
+      30.006598482349055,
+      97.99885648942252
+    ],
+    "test_FPR_range_percent": [
+      2.8495495495495433,
+      4.238738738738734
+    ]
+  },
+  "SVM": {
+    "families": 8,
+    "unseen_increases": 2,
+    "unseen_decreases": 6,
+    "fpr_increases": 8,
+    "seen_increases": 0,
+    "Q1_unseen_range_percent": [
+      24.89277466182778,
+      83.19882611885546
+    ],
+    "test_FPR_range_percent": [
+      3.3027027027027,
+      4.64864864864864
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": [
+    "Generic",
+    1,
+    42,
+    {
+      "C": 1.0,
+      "gamma": "scale"
+    }
+  ],
+  "parameters": {
+    "C": 1.0,
+    "gamma": "scale"
+  },
+  "seen_recall": 0.6610633046494564,
+  "threshold": 1.2069127339111219,
+  "timing": {
+    "phase": "selection",
+    "family": "Generic",
+    "question": "Q1",
+    "seed": 42,
+    "candidate": 1,
+    "C": 1.0,
+    "gamma": "scale",
+    "train_rows": 103101,
+    "validation_rows": 25732,
+    "test_rows": 0,
+    "fit_seconds": 959.6497824170074,
+    "validation_predict_seconds": 67.99957845799509,
+    "test_predict_seconds": null,
+    "run_seconds": 1027.675023208998
+  }
+}

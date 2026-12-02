@@ -1,0 +1,172 @@
+[
+  {
+    "family": "Analysis",
+    "max_depth": 20,
+    "min_samples_leaf": 2,
+    "candidates": [
+      [
+        0.880706789846623,
+        20,
+        2
+      ],
+      [
+        0.8796753072024397,
+        null,
+        1
+      ]
+    ]
+  },
+  {
+    "family": "Backdoor",
+    "max_depth": 20,
+    "min_samples_leaf": 2,
+    "candidates": [
+      [
+        0.8748100473764191,
+        20,
+        2
+      ],
+      [
+        0.8722177527487261,
+        null,
+        1
+      ]
+    ]
+  },
+  {
+    "family": "DoS",
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "candidates": [
+      [
+        0.8642614224456602,
+        20,
+        2
+      ],
+      [
+        0.8674651288875745,
+        null,
+        1
+      ]
+    ]
+  },
+  {
+    "family": "Exploits",
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "candidates": [
+      [
+        0.8421545960132475,
+        20,
+        2
+      ],
+      [
+        0.8439042679497594,
+        null,
+        1
+      ]
+    ]
+  },
+  {
+    "family": "Fuzzers",
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "candidates": [
+      [
+        0.9819155017408928,
+        20,
+        2
+      ],
+      [
+        0.9838902458036689,
+        null,
+        1
+      ]
+    ]
+  },
+  {
+    "family": "Generic",
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "candidates": [
+      [
+        0.8140884530718431,
+        20,
+        2
+      ],
+      [
+        0.8170902541524915,
+        null,
+        1
+      ]
+    ]
+  },
+  {
+    "family": "Reconnaissance",
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "candidates": [
+      [
+        0.8709907341411262,
+        20,
+        2
+      ],
+      [
+        0.8754573532905678,
+        null,
+        1
+      ]
+    ]
+  },
+  {
+    "family": "Shellcode",
+    "max_depth": 20,
+    "min_samples_leaf": 2,
+    "candidates": [
+      [
+        0.8778836732876102,
+        20,
+        2
+      ],
+      [
+        0.8753451500846174,
+        null,
+        1
+      ]
+    ]
+  },
+  {
+    "family": "Worms",
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "candidates": [
+      [
+        0.8771588851097664,
+        20,
+        2
+      ],
+      [
+        0.8804717522858784,
+        null,
+        1
+      ]
+    ]
+  },
+  {
+    "family": "NONE",
+    "max_depth": 20,
+    "min_samples_leaf": 2,
+    "candidates": [
+      [
+        0.8745312568932809,
+        20,
+        2
+      ],
+      [
+        0.8708254290378082,
+        null,
+        1
+      ]
+    ]
+  }
+]

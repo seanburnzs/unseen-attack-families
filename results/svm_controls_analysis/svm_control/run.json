@@ -1,0 +1,199 @@
+{
+  "arguments": {
+    "data": "/var/folders/28/__3_5r5n41s_g72gd91xnmc80000gn/T/svm_data_wrkj0_7e/data",
+    "family": [
+      "NONE"
+    ],
+    "families": [
+      "NONE"
+    ],
+    "target_fpr": 0.01,
+    "evaluate": true,
+    "run_mode": "all_families_paired",
+    "questions": [
+      "Q1",
+      "Q2"
+    ]
+  },
+  "seeds": [
+    42
+  ],
+  "selections": [
+    {
+      "family": "NONE",
+      "C": 1.0,
+      "gamma": "scale",
+      "selection_seed": 42,
+      "validation_candidates": [
+        {
+          "parameters": {
+            "C": 1.0,
+            "gamma": "scale"
+          },
+          "seen_recall": 0.8010323377597388,
+          "threshold": 1.1142070164037008
+        },
+        {
+          "parameters": {
+            "C": 10.0,
+            "gamma": "scale"
+          },
+          "seen_recall": 0.795694180967927,
+          "threshold": 1.2595834196700642
+        }
+      ]
+    }
+  ],
+  "paired_intervals": [],
+  "model": {
+    "class": "SVC",
+    "kernel": "rbf",
+    "candidates": [
+      {
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      {
+        "C": 10.0,
+        "gamma": "scale"
+      }
+    ],
+    "class_weight": "balanced",
+    "probability": false,
+    "cache_size": 512,
+    "score": "decision_function"
+  },
+  "selection_policy": "Q1 / first seed; maximize validation seen recall at calibrated FPR; first candidate wins ties; reuse for Q2",
+  "weighting_difference": "SVM balanced uses full training class counts; RF balanced_subsample uses each bootstrap sample",
+  "preprocessing": "Team categorical OneHotEncoder + training-fitted numeric StandardScaler",
+  "scaling_scope": "Numeric predictors only; one-hot indicators remain 0/1",
+  "revision": "SVM_Mac_Final_RF_Aligned_v2",
+  "python": "3.12.14",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "scikit_learn": "1.7.2",
+  "timings": [
+    {
+      "phase": "selection",
+      "family": "NONE",
+      "question": "Q1",
+      "seed": 42,
+      "candidate": 1,
+      "C": 1.0,
+      "gamma": "scale",
+      "train_rows": 131651,
+      "validation_rows": 33408,
+      "test_rows": 0,
+      "fit_seconds": 253.37092704200768,
+      "validation_predict_seconds": 30.976672916003736,
+      "test_predict_seconds": null,
+      "run_seconds": 284.3565813329915
+    },
+    {
+      "phase": "selection",
+      "family": "NONE",
+      "question": "Q1",
+      "seed": 42,
+      "candidate": 2,
+      "C": 10.0,
+      "gamma": "scale",
+      "train_rows": 131651,
+      "validation_rows": 33408,
+      "test_rows": 0,
+      "fit_seconds": 284.03635054201004,
+      "validation_predict_seconds": 28.296906624993426,
+      "test_predict_seconds": null,
+      "run_seconds": 312.34214070800226
+    },
+    {
+      "phase": "evaluation",
+      "family": "NONE",
+      "question": "Q1",
+      "seed": 42,
+      "candidate": null,
+      "C": 1.0,
+      "gamma": "scale",
+      "train_rows": 131651,
+      "validation_rows": 33408,
+      "test_rows": 82332,
+      "fit_seconds": 266.98251025000354,
+      "validation_predict_seconds": 31.64887416700367,
+      "test_predict_seconds": 80.4977667080093,
+      "run_seconds": 379.1551057500037
+    },
+    {
+      "phase": "evaluation",
+      "family": "NONE",
+      "question": "Q2",
+      "seed": 42,
+      "candidate": null,
+      "C": 1.0,
+      "gamma": "scale",
+      "train_rows": 131651,
+      "validation_rows": 33408,
+      "test_rows": 82332,
+      "fit_seconds": 277.9348012079863,
+      "validation_predict_seconds": 31.65112974999647,
+      "test_predict_seconds": 77.17325791700569,
+      "run_seconds": 386.7850299999991
+    }
+  ],
+  "data_manifest_sha256": "04ee5e4362a3debdbe7daeecd86cfe80740fc6913b16e96e770ff5de1afd08f9",
+  "reference_rf_script_sha256": "a6ca9fd289e95ea91b337a83ae268c7b85f1fd4f3b2e74a1bcf239a1918cbdbd",
+  "note": "1% is a planning target on validation normals, not a guaranteed test FPR. Two predeclared candidates selected using validation only. Decision scores are not probabilities. Seed changes do not randomize this deterministic SVC. All requested families use Q1/Q2. One seed by default because SVC is deterministic. ",
+  "mac_identity": {
+    "script_sha256": "8c3f7e125404c1a0a63245d8d33f805ead0812a5dd0353458ccd419b8881d114",
+    "data_zip_sha256": "7218d5dbb80f987cf5e0c373ce0b6c6e27f977af21919a7f302cc0734767c596",
+    "manifest_sha256": "04ee5e4362a3debdbe7daeecd86cfe80740fc6913b16e96e770ff5de1afd08f9",
+    "families": [
+      "NONE"
+    ],
+    "questions": [
+      "Q1",
+      "Q2"
+    ],
+    "seeds": [
+      42
+    ],
+    "target_fpr": 0.01,
+    "evaluate": true,
+    "candidates": [
+      {
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      {
+        "C": 10.0,
+        "gamma": "scale"
+      }
+    ],
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.7.2",
+    "scipy": "1.18.1"
+  },
+  "timing_definitions": {
+    "fit_seconds": "Training-fitted preprocessing and estimator fit; same scope as RF.",
+    "validation_predict_seconds": "Input column selection, preprocessing and batch decision_function only; same scope as RF prediction.",
+    "test_predict_seconds": "Input column selection, preprocessing and batch decision_function only; same scope as RF prediction.",
+    "run_seconds": "Construction, fit, calibration and metrics; excludes extra diagnostics and checkpoint writes.",
+    "resume": "Stored durations refer to original completed work, not checkpoint loading."
+  },
+  "status": "completed",
+  "completed_models": [
+    {
+      "family": "NONE",
+      "question": "Q1",
+      "seed": 42
+    },
+    {
+      "family": "NONE",
+      "question": "Q2",
+      "seed": 42
+    }
+  ],
+  "completed_families": [
+    "NONE"
+  ]
+}

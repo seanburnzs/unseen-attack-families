@@ -1,0 +1,33 @@
+{
+  "key": [
+    "Shellcode",
+    2,
+    42,
+    {
+      "C": 10.0,
+      "gamma": "scale"
+    }
+  ],
+  "parameters": {
+    "C": 10.0,
+    "gamma": "scale"
+  },
+  "seen_recall": 0.7912621359223301,
+  "threshold": 1.2711254590882182,
+  "timing": {
+    "phase": "selection",
+    "family": "Shellcode",
+    "question": "Q1",
+    "seed": 42,
+    "candidate": 2,
+    "C": 10.0,
+    "gamma": "scale",
+    "train_rows": 130754,
+    "validation_rows": 33195,
+    "test_rows": 0,
+    "fit_seconds": 909.6977056250034,
+    "validation_predict_seconds": 82.33835466699384,
+    "test_predict_seconds": null,
+    "run_seconds": 992.0875794579915
+  }
+}

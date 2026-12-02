@@ -1,0 +1,2 @@
+PASS: 54 fits; 108 metric rows; calibration budgets; row identity; saved predictions; checkpoint selection; nine paired intervals; code/data hashes
+PASS: all 54 checkpoints reproduce every recorded test score within 1e-5; all nine preprocessors match training-only refits

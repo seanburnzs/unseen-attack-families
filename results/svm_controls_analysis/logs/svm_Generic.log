@@ -1,0 +1,39 @@
+Python 3.12.14 | pandas 2.2.3 | numpy 2.3.5 | sklearn 1.7.2
+                train  validation   test
+attack_cat                              
+Normal          43520       10741  37000
+Generic         28550        7676  18871
+Exploits        25953        6664  11132
+Fuzzers         14069        3424   6062
+DoS              9482        2378   4089
+Reconnaissance   6458        1622   3496
+Analysis         1453         369    677
+Backdoor         1168         293    583
+Shellcode         897         213    378
+Worms             101          28     44
+Excluded attack families: ['Generic']
+Planned fits including selection: 4
+Evaluation mode: full test
+Shared full test rows: 82332
+[1/1] Exclude Generic: train=103,101, validation=25,732
+  Select candidate 1: {'C': 1.0, 'gamma': 'scale'}
+  Select candidate 2: {'C': 10.0, 'gamma': 'scale'}
+  Selected: {'C': 1.0, 'gamma': 'scale'}
+  Start fit: Generic, Q1, seed=42
+  Fit complete: 623.0s. Validation scoring...
+  Test scoring...
+  Generic Q1: unseen=29.01%, seen=61.80%, FPR=3.30%
+  Start fit: Generic, Q2, seed=42
+  Fit complete: 599.2s. Validation scoring...
+  Test scoring...
+  Generic Q2: unseen=16.07%, seen=61.35%, FPR=4.29%
+    family question  seed       split  threshold   rows  normal_rows  unseen_rows  seen_attack_rows  unseen_recall  seen_recall       fpr  accuracy  binary_f1  average_precision     tn    fp     fn     tp
+0  Generic       Q1    42  validation   1.206913  25732        10741            0             14991            NaN     0.661063  0.009962  0.798383   0.792546           0.983469  10634   107   5081   9910
+1  Generic       Q1    42        test   1.206913  82332        37000        18871             26461       0.290128     0.617966  0.033027  0.699667   0.638394           0.896676  35778  1222  23505  21827
+2  Generic       Q2    42  validation   1.213958  25732        10741            0             14991            NaN     0.629978  0.009962  0.780274   0.769619           0.982393  10634   107   5547   9444
+3  Generic       Q2    42        test   1.213958  82332        37000        18871             26461       0.160670     0.613469  0.042946  0.664092   0.582147           0.869456  35411  1589  26067  19265
+All requested experiments completed
+  excluded_family  test_attacks  Q1_unseen_recall_pct  Q2_unseen_recall_pct  change_Q2_minus_Q1_pp  Q1_seen_recall_pct  Q2_seen_recall_pct  Q1_FPR_pct  Q2_FPR_pct  paired_ci95_low_pp  paired_ci95_high_pp
+0         Generic         18871                 29.01                 16.07                 -12.95                61.8               61.35         3.3        4.29              -14.76               -11.25
+Results: strengthen_20261120/svm/Generic
+ZIP: strengthen_20261120/svm/Generic_bundle.zip
